@@ -99,6 +99,9 @@ jobs:
       - name: Importar recursos y analizar proyecto
         run: godot --headless --editor --path beisbol-cuba-360 --quit
 
+      - name: Instalar plantilla Android de Gradle en el proyecto
+        run: godot --headless --editor --path beisbol-cuba-360 --install-android-build-template --quit
+
       - name: Probar reglas básicas del béisbol
         run: godot --headless --path beisbol-cuba-360 --script res://tests/test_baseball_rules.gd
 
