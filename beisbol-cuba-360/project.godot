@@ -14,3 +14,12 @@ window/stretch/mode="canvas_items"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
 environment/defaults/default_clear_color=Color(0.025, 0.045, 0.07, 1)
+
+[autoload]
+DevicePerformance="*res://scripts/device_performance.gd"
+
+[editor_plugins]
+enabled=PackedStringArray("res://addons/DeviceMemoryPlugin/plugin.cfg")
+
+[display]
+window/handheld/orientation=1
