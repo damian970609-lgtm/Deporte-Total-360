@@ -114,7 +114,7 @@ func _build_stadium() -> void:
 	var sun := DirectionalLight3D.new()
 	sun.rotation_degrees = Vector3(-48, -25, 0)
 	sun.light_energy = 1.2
-	sun.shadow_enabled = true
+	sun.shadow_enabled = bool(DevicePerformance.current_profile.get("dynamic_shadows", false))
 	sun.add_to_group("dynamic_shadow_light")
 	add_child(sun)
 
