@@ -55,7 +55,7 @@ Las nóminas de inscripción no son la alineación titular de un partido. El sis
 Incidencias de los datos que se conservan expresamente:
 - Artemisa: el anuncio consultado declara 3 receptores, 9 jugadores de cuadro, 7 jardineros y 14 lanzadores (la suma es 33). El catálogo lo marca para conciliación, no elimina jugadores por intuición.
 - Isla de la Juventud: el anuncio consultado declara una lista inicial de 29 y dice que faltaban tres para completar 32. El catálogo no inventa esos tres nombres.
-- Villa Clara e Industriales: el catálogo conserva referencias de nómina publicadas y la página de temporada, pero se deben cruzar con el acta final antes de fijar una lista final.
+- Industriales y Villa Clara: se agregaron las actualizaciones publicadas de 32 jugadores; aún deben seguirse cambios durante el campeonato.
 - Todas las listas requieren reconciliar movimientos posteriores, sustituciones y jugadores que efectivamente participaron.
 
 ## Selección Cuba
@@ -92,11 +92,13 @@ La nota de 2017 atribuye por error el Latinoamericano a Cienfuegos; el directori
   - Mayabeque: https://www.baseballdecuba.com/mayabeque-apuesta-por-un-regreso-a-la-postemporada-despues-de-su-historica-64-serie-nacional/
   - Matanzas: https://www.baseballdecuba.com/matanzas-presenta-su-nomina-para-la-65-serie-nacional-con-el-reto-de-defender-la-corona/
   - Cienfuegos: https://www.baseballdecuba.com/cienfuegos-anuncia-su-nomina-para-la-65-serie-nacional-con-el-regreso-de-figuras-consagradas/
+  - Villa Clara: https://www.baseballdecuba.com/villa-clara-anuncia-su-nomina-para-la-65-serie-nacional/
   - Sancti Spíritus: https://www.baseballdecuba.com/frederich-cepeda-encabeza-a-sancti-spiritus-para-la-65-serie-nacional-nuevamente-compartira-equipo-con-su-hijo/
   - Ciego de Ávila: https://www.baseballdecuba.com/ciego-de-avila-anuncia-su-equipo-para-la-65-serie-nacional/
   - Camagüey: https://www.baseballdecuba.com/camaguey-anuncia-su-nomina-para-la-65-serie-nacional-con-miguel-borroto-de-regreso/
   - Las Tunas: https://www.baseballdecuba.com/las-tunas-apuesta-por-velocidad-y-juventud-para-la-65-serie-nacional/
   - Holguín: https://www.baseballdecuba.com/holguin-presenta-su-nomina-para-la-65-serie-nacional-con-la-mira-puesta-en-los-playoffs/
+  - Industriales (actualización final 4 oct 2026): https://radiococooficial.blogspot.com/2026/10/65-serie-nacional-aqui-el-roster.html
   - Granma: https://www.baseballdecuba.com/granma-presenta-su-nomina-para-la-65-serie-nacional-con-la-mirada-puesta-en-recuperar-protagonismo/
   - Santiago de Cuba: https://www.baseballdecuba.com/santiago-de-cuba-anuncia-su-nomina-para-la-65-serie-nacional-con-la-mira-puesta-en-el-noveno-titulo/
   - Guantánamo: https://www.baseballdecuba.com/guantanamo-apuesta-por-nueva-direccion-para-dejar-atras-el-sotano-en-la-65-serie-nacional/
