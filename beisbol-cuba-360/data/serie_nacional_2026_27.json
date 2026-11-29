@@ -46,7 +46,10 @@
       "sameGroupGames": 24,
       "otherGroupSameZoneGames": 20,
       "total": 44
-    }
+    },
+    "dataCollectedOn": "2026-11-28",
+    "rosterBasis": "Nóminas anunciadas al inicio de la temporada, principalmente entre el 14 y el 19 de septiembre de 2026; pueden existir movimientos posteriores.",
+    "rosterVerification": "Lista inicial de referencia para el videojuego, no padrón oficial en tiempo real. Confirmar altas, bajas y sustituciones antes de declarar una nómina definitiva."
   },
   "uniformDesignPolicy": {
     "status": "game_concept_not_official_replica",
@@ -136,7 +139,9 @@
           "trim": "#F5F4ED"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 32,
+      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
     },
     {
       "id": "ART",
@@ -216,7 +221,9 @@
           "trim": "#A78BBF"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 33,
+      "rosterStatus": "33 names across published position lists; exceeds 32-player registration limit; reconcile with official final roster before release"
     },
     {
       "id": "IJV",
@@ -233,7 +240,7 @@
         "#F4F1E8"
       ],
       "rosterSource": "https://www.baseballdecuba.com/isla-de-la-juventud-apuesta-por-una-profunda-renovacion-para-la-65-serie-nacional/",
-      "rosterStatus": "published_list_includes_29_names; confirm three remaining roster slots",
+      "rosterStatus": "29 names in located published list; three roster places not confirmed; do not invent",
       "players": {
         "catchers": [
           "César Vega",
@@ -293,7 +300,8 @@
           "trim": "#F4F1E8"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 29
     },
     {
       "id": "IND",
@@ -372,7 +380,9 @@
           "trim": "#F6F6F2"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 32,
+      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
     },
     {
       "id": "MAY",
@@ -451,7 +461,9 @@
           "trim": "#28834D"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 32,
+      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
     },
     {
       "id": "MTZ",
@@ -530,7 +542,9 @@
           "trim": "#F7F4EC"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 32,
+      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
     },
     {
       "id": "CFG",
@@ -609,7 +623,9 @@
           "trim": "#F5F4ED"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 32,
+      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
     },
     {
       "id": "VCL",
@@ -688,7 +704,9 @@
           "trim": "#F6F3EC"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 32,
+      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
     },
     {
       "id": "SSP",
@@ -767,7 +785,9 @@
           "trim": "#F6F3EC"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 32,
+      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
     },
     {
       "id": "CAV",
@@ -846,7 +866,9 @@
           "trim": "#F5F2E8"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 32,
+      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
     },
     {
       "id": "CMG",
@@ -925,7 +947,9 @@
           "trim": "#F5F1E8"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 32,
+      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
     },
     {
       "id": "LTU",
@@ -1004,7 +1028,9 @@
           "trim": "#24569B"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 32,
+      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
     },
     {
       "id": "HOL",
@@ -1083,7 +1109,9 @@
           "trim": "#F4F2EB"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 32,
+      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
     },
     {
       "id": "GRA",
@@ -1162,7 +1190,9 @@
           "trim": "#F4F1E9"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 32,
+      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
     },
     {
       "id": "SCU",
@@ -1241,7 +1271,9 @@
           "trim": "#F6F3EA"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 32,
+      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
     },
     {
       "id": "GTM",
@@ -1320,7 +1352,9 @@
           "trim": "#F5F3EC"
         }
       },
-      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey",
+      "rosterCountListed": 32,
+      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
     }
   ],
   "nationalTeam": {
