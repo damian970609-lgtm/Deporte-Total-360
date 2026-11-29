@@ -9,6 +9,8 @@ var home_selector: OptionButton
 var away_selector: OptionButton
 var home_stadium_label: Label
 var away_stadium_label: Label
+var home_heading: Label
+var away_heading: Label
 var cuba_note: Label
 var rival_input: LineEdit
 
@@ -68,7 +70,7 @@ func _build_screen() -> void:
 	mode_selector.item_selected.connect(_update_mode)
 	layout.add_child(mode_selector)
 
-	_add_heading(layout, "EQUIPO LOCAL")
+	home_heading = _add_heading(layout, "EQUIPO LOCAL")
 	home_selector = OptionButton.new()
 	home_selector.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	home_selector.item_selected.connect(_update_team_details)
@@ -76,7 +78,7 @@ func _build_screen() -> void:
 	home_stadium_label = _detail_label()
 	layout.add_child(home_stadium_label)
 
-	_add_heading(layout, "EQUIPO VISITANTE")
+	away_heading = _add_heading(layout, "EQUIPO VISITANTE")
 	away_selector = OptionButton.new()
 	away_selector.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	away_selector.item_selected.connect(_update_team_details)
@@ -111,11 +113,12 @@ func _build_screen() -> void:
 	footer.add_theme_color_override("font_color", Color("#98A5B5"))
 	layout.add_child(footer)
 
-func _add_heading(parent: VBoxContainer, text_value: String) -> void:
+func _add_heading(parent: VBoxContainer, text_value: String) -> Label:
 	var label := Label.new()
 	label.text = text_value
 	label.add_theme_color_override("font_color", Color("#D1B45A"))
 	parent.add_child(label)
+	return label
 
 func _detail_label() -> Label:
 	var label := Label.new()
@@ -159,6 +162,8 @@ func _update_mode(_index: int = -1) -> void:
 	away_selector.visible = not cuba_mode
 	home_stadium_label.visible = not cuba_mode
 	away_stadium_label.visible = not cuba_mode
+	home_heading.visible = not cuba_mode
+	away_heading.visible = not cuba_mode
 	rival_input.visible = cuba_mode
 	cuba_note.visible = cuba_mode
 	if cuba_mode:
