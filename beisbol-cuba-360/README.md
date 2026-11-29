@@ -1,24 +1,48 @@
 # BÉISBOL CUBA 360°
 
-Videojuego Android de béisbol 3D inspirado en la Serie Nacional cubana y la selección de Cuba.
+Videojuego Android de béisbol con jugabilidad clásica, inspirado en la Serie Nacional cubana y la selección nacional.
 
-## Estado actual
-Prototipo inicial en Godot 4.4. Incluye un diamante 3D generado por código, jugadores provisionales, pelota, cámara, marcador y controles táctiles de LANZAR y BATEAR. La mecánica de contacto es una primera simulación para validar el ciclo del turno al bate; no representa todavía un motor físico o reglas completas.
+## Estado actual del repositorio
+
+El videojuego está aislado en esta carpeta; la app Flutter Deporte Total 360° de la raíz no se modifica.
+
+Incluye:
+- Proyecto Godot 4.4 con renderizador Compatibility.
+- Catálogo de 16 equipos de la 65.ª Serie Nacional 2026-2027.
+- Estadios principales y ficha histórica preliminar de capacidad/dimensiones.
+- Nóminas iniciales publicadas para los 16 equipos, con incidencias de verificación señaladas.
+- Convocatoria histórica de 24 jugadores de Cuba para Santo Domingo 2026.
+- Pantalla inicial para escoger Serie Nacional o selección Cuba y equipo local/visitante.
+- Prototipo 3D básico con campo provisional, jugadores temporales, pelota, marcador y botones de LANZAR/BATEAR.
+- Documentación del modelo de jugabilidad clásica y hoja de ruta.
 
 ## Abrir el proyecto
-1. Instala Godot 4.4 o una versión 4.x compatible.
-2. Abre el gestor de proyectos y selecciona esta carpeta.
-3. Ejecuta la escena scenes/main.tscn.
 
-## Dirección del producto
-- Modo Serie Nacional: equipos provinciales, calendario, clasificación y playoffs.
-- Modo Cuba: selección nacional y partidos internacionales.
-- Partido completo: nueve entradas, conteo de bolas/strikes, outs, corredores, bateo, pitcheo y defensa.
-- Controles táctiles adaptados a Android.
-- Calidad visual 3D progresiva, con modelos, animaciones, estadios, iluminación y público optimizados para móviles.
+1. Instala Godot 4.x (la base se configuró para Godot 4.4).
+2. Abre el gestor de proyectos y selecciona la carpeta `beisbol-cuba-360`.
+3. Ejecuta el proyecto. La entrada actual es la pantalla de selección de competencia y equipos.
 
-## Limitaciones del prototipo
-Los jugadores son cápsulas de prueba y el estadio usa geometría básica. No hay todavía plantillas oficiales, licencias, nombres/rostros reales, audio, IA defensiva ni exportación Android configurada. Los datos de equipos y jugadores se incorporarán desde fuentes autorizadas o contenido original.
+## Diseño de jugabilidad
 
-## Objetivo técnico
-Godot 4.x + GDScript, renderizador Compatibility para ampliar compatibilidad móvil. El juego se mantiene en esta carpeta para no alterar la aplicación Flutter Deporte Total 360° que vive en la raíz del repositorio.
+La especificación de controles clásicos está en `docs/CLASSIC_GAMEPLAY.md`: bateo manual por tiempo y dirección, selección y apuntado de lanzamientos, fildeo manual, tiros a bases, corrido, alineaciones, bullpen, sustituciones y cámaras.
+
+## Datos y fuentes
+
+- `data/serie_nacional_2026_27.json`: equipos, grupos, fuentes de nómina, jugadores y paletas de uniforme conceptuales.
+- `data/stadium_reference_2017.json`: medidas y capacidades históricas preliminares.
+- `docs/RESEARCH_SOURCES.md`: fuentes, fechas de corte, límites y notas de derechos.
+
+Los datos no son un feed oficial en tiempo real. Nóminas y uniformes deben actualizarse por temporada. Las camisetas y escudos se crearán de manera original o con autorización.
+
+## Limitaciones actuales
+
+No es todavía un juego completo ni un APK instalable. El estadio y los jugadores usan geometría provisional; el motor actual no tiene reglas completas, IA defensiva, animaciones, estadística completa, modelos de uniformes, audio, guardado ni exportación Android configurada. La convocatoria de Cuba se conserva como roster histórico de Santo Domingo 2026; no se presenta como selección permanente.
+
+## Próximos hitos
+
+1. Importación y validación en Godot 4.4.
+2. Motor de reglas independiente y pruebas de béisbol.
+3. Lineup de nueve y alineaciones de pitcheo; conectar rosters.
+4. Bateo/pitcheo/fildeo clásicos con movimiento físico real.
+5. Modelos 3D, animaciones, estadios y uniformes.
+6. Exportación Android y pruebas de rendimiento en teléfonos reales.
