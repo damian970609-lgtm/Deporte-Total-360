@@ -58,11 +58,14 @@
       "team": "Industriales",
       "galleryPage": "https://www.beisbolencuba.com/estadios/latinoamericano.html",
       "referenceImage": "https://commons.wikimedia.org/wiki/Category:Estadio_Latinoamericano",
-      "imageTitle": "Latinoamericano panorama",
-      "license": "Varies by individual file; inspect file page",
-      "creator": "Consultar pie de foto individual en Béisbol en Cuba",
-      "useStatus": "reference_only_permission_needed",
-      "notes": "Category holds multiple exterior, stands and crowd photos. Do not assume one category license covers all files."
+      "imageTitle": "La Habana - Estadio Latinoamericano",
+      "license": "CC BY-SA 2.0 Germany",
+      "creator": "Goodgirl",
+      "useStatus": "reusable_with_attribution_and_sharealike_review",
+      "notes": "Category holds multiple exterior, stands and crowd photos. Do not assume one category license covers all files.",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:La_Habana_-_Estadio_Latinoamericano.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/La_Habana_-_Estadio_Latinoamericano.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
     },
     {
       "teamId": "MTZ",
@@ -70,11 +73,14 @@
       "team": "Matanzas",
       "galleryPage": "https://www.beisbolencuba.com/estadios/victoria-de-giron.html",
       "referenceImage": null,
-      "imageTitle": "Victoria de Girón in Matanzas",
-      "license": "Not stated on gallery page; reference only",
-      "creator": "Consultar pie de foto individual en Béisbol en Cuba",
-      "useStatus": "reference_only_permission_needed",
-      "notes": "User-submitted stadium image."
+      "imageTitle": "Panoramic View of Victoria de Giron Stadium",
+      "license": "CC0 1.0",
+      "creator": "Ryan.kimber",
+      "useStatus": "reusable_under_cc0",
+      "notes": "User-submitted stadium image.",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Panoramic_View_of_Victoria_de_Giron_Stadium,_from_the_1st-base_line_seats,_Jan_2013.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Panoramic_View_of_Victoria_de_Giron_Stadium%2C_from_the_1st-base_line_seats%2C_Jan_2013.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     {
       "teamId": "CFG",
@@ -82,11 +88,13 @@
       "team": "Cienfuegos",
       "galleryPage": "https://www.beisbolencuba.com/estadios/5-de-septiembre.html",
       "referenceImage": "https://commons.wikimedia.org/wiki/File:CincodeSeptiembre.jpg",
-      "imageTitle": "September 5th Stadium",
+      "imageTitle": "CincodeSeptiembre.jpg",
       "license": "Public domain (author dedication)",
       "creator": "Lexus",
-      "useStatus": "reuse_subject_to_individual_file_terms",
-      "notes": "Public-domain dedication verified on individual file page."
+      "useStatus": "reusable_public_domain",
+      "notes": "Public-domain dedication verified on individual file page.",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:CincodeSeptiembre.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/CincodeSeptiembre.jpg"
     },
     {
       "teamId": "VCL",
@@ -142,11 +150,13 @@
       "team": "Las Tunas",
       "galleryPage": "https://www.beisbolencuba.com/estadios/julio-antonio-mella.html",
       "referenceImage": null,
-      "imageTitle": "The Mella before a game",
-      "license": "Not stated on gallery page; reference only",
-      "creator": "Consultar pie de foto individual en Béisbol en Cuba",
-      "useStatus": "reference_only_permission_needed",
-      "notes": "Fan-submitted image showing stands before first pitch."
+      "imageTitle": "JulioAntonioMella.jpg",
+      "license": "Public domain (author dedication)",
+      "creator": "Lexus",
+      "useStatus": "reusable_public_domain",
+      "notes": "Fan-submitted image showing stands before first pitch.",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:JulioAntonioMella.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/JulioAntonioMella.jpg"
     },
     {
       "teamId": "HOL",
@@ -154,11 +164,13 @@
       "team": "Holguín",
       "galleryPage": "https://www.beisbolencuba.com/estadios/calixto-garcia.html",
       "referenceImage": "https://commons.wikimedia.org/wiki/File:CalixtoGarcia.jpg",
-      "imageTitle": "Calixto Garcia Stadium",
+      "imageTitle": "CalixtoGarcia.jpg",
       "license": "Public domain (author dedication)",
       "creator": "Lexus",
-      "useStatus": "reuse_subject_to_individual_file_terms",
-      "notes": "Public-domain dedication verified on individual file page."
+      "useStatus": "reusable_public_domain",
+      "notes": "Public-domain dedication verified on individual file page.",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:CalixtoGarcia.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/CalixtoGarcia.jpg"
     },
     {
       "teamId": "GRA",
@@ -181,8 +193,10 @@
       "imageTitle": "Stadio Guillermon Moncada",
       "license": "Public domain (author dedication)",
       "creator": "Ruigeroeland",
-      "useStatus": "reuse_subject_to_individual_file_terms",
-      "notes": "Public-domain dedication verified on individual file page."
+      "useStatus": "reusable_public_domain",
+      "notes": "Public-domain dedication verified on individual file page.",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Stadio_Guillermon_Moncada.JPG",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Stadio_Guillermon_Moncada.JPG"
     },
     {
       "teamId": "GTM",
@@ -190,11 +204,13 @@
       "team": "Guantánamo",
       "galleryPage": "https://www.beisbolencuba.com/estadios/nguyen-van-troi.html",
       "referenceImage": "https://commons.wikimedia.org/wiki/File:NguyenVanTroi.jpg",
-      "imageTitle": "Nguyen Van Troi Stadium",
+      "imageTitle": "NguyenVanTroi.jpg",
       "license": "Public domain (author dedication)",
       "creator": "Lexus",
-      "useStatus": "reuse_subject_to_individual_file_terms",
-      "notes": "Public-domain dedication verified on individual file page."
+      "useStatus": "reusable_public_domain",
+      "notes": "Public-domain dedication verified on individual file page.",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:NguyenVanTroi.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/NguyenVanTroi.jpg"
     }
   ],
   "uniformsAndPlayers": [
@@ -264,5 +280,7 @@
   ],
   "missingResearch": "Complete current-season uniform photo coverage for every club and exact stadium photo coverage for all 16 home parks are not yet verified. Some fan gallery pages are historical and some photos have no reuse license.",
   "sourceDirectory": "https://www.beisbolencuba.com/estadios/",
-  "stadiumGalleryCoverage": "All 16 Serie Nacional home stadium pages linked from the Beisbol en Cuba directory; the site says it is run by baseball fans and user image galleries are not a blanket reuse license."
+  "stadiumGalleryCoverage": "All 16 Serie Nacional home stadium pages linked from the Beisbol en Cuba directory; the site says it is run by baseball fans and user image galleries are not a blanket reuse license.",
+  "openLicenseReferenceCount": 7,
+  "note": "Direct image file URLs are provided only for files with an explicitly reviewed open license. Editorial/fan gallery content is not packaged or treated as reusable."
 }
