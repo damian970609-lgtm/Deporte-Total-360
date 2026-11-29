@@ -22,19 +22,19 @@ class DeviceMemoryPlugin(godot: Godot) : GodotPlugin(godot) {
     }
 
     @UsedByGodot
-    fun getTotalRamMb(): Long {
+    fun getTotalRamMb(): Int {
         val manager = activityManager() ?: return 0L
         val memoryInfo = ActivityManager.MemoryInfo()
         manager.getMemoryInfo(memoryInfo)
-        return memoryInfo.totalMem / (1024L * 1024L)
+        return (memoryInfo.totalMem / (1024L * 1024L)).toInt()
     }
 
     @UsedByGodot
-    fun getAvailableRamMb(): Long {
+    fun getAvailableRamMb(): Int {
         val manager = activityManager() ?: return 0L
         val memoryInfo = ActivityManager.MemoryInfo()
         manager.getMemoryInfo(memoryInfo)
-        return memoryInfo.availMem / (1024L * 1024L)
+        return (memoryInfo.availMem / (1024L * 1024L)).toInt()
     }
 
     @UsedByGodot
