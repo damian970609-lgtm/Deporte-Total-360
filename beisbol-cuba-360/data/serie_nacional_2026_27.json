@@ -76,7 +76,7 @@
         "#F2C94C",
         "#F5F4ED"
       ],
-      "rosterSource": "https://www.beisbolencuba.com/foros/serie-nacional-de-beisbol/serie-nacional-beisbol-toma-forma-propia.html",
+      "rosterSource": "https://www.baseballdecuba.com/pinar-del-rio-anuncia-su-nomina-oficial-para-la-65-serie-nacional-de-beisbol/",
       "players": {
         "catchers": [
           "Jorge Yoan Rojas",
@@ -311,13 +311,12 @@
       "stadium": "Latinoamericano",
       "zone": "Occidental",
       "group": "A",
-      "manager": "Guillermo Carmona",
       "palette": [
         "#123B72",
         "#32BBD0",
         "#F6F6F2"
       ],
-      "rosterSource": "https://radiococooficial.blogspot.com/2026/10/65-serie-nacional-aqui-el-roster.html",
+      "rosterSource": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/industriales.html",
       "players": {
         "catchers": [
           "Pedro Daniel Roque",
@@ -398,26 +397,26 @@
         "#6E328E",
         "#28834D"
       ],
-      "rosterSource": "https://www.beisbolencuba.com/foros/serie-nacional-de-beisbol/serie-nacional-beisbol-toma-forma-propia.html",
+      "rosterSource": "https://www.baseballdecuba.com/mayabeque-apuesta-por-un-regreso-a-la-postemporada-despues-de-su-historica-64-serie-nacional/",
       "players": {
         "catchers": [
           "Lázaro Ponce",
-          "Jorge Luis Silva",
-          "Roicel Ceballo"
+          "Jorge L. Silva",
+          "Roisel Caballeros"
         ],
         "infielders": [
           "Lázaro Martínez",
           "Osbel Pacheco",
           "Geiser Borroto",
-          "Xian Vega",
-          "Annier Fonseca",
+          "Xiam Vega",
+          "Anniel Fonseca",
           "Mario Miranda"
         ],
         "outfielders": [
-          "Dennys Laza",
+          "Dennis Laza",
           "Alexander Pozo",
           "Frank Alfonso",
-          "Yoassan Guillén",
+          "Yoasán Guillén",
           "Lázaro Hernández",
           "Lázaro Capote",
           "Carlos Carralero",
@@ -426,18 +425,18 @@
         "pitchers": [
           "Yadián Martínez",
           "José I. Bermúdez",
-          "Anyansel Álvarez",
+          "Alyanser Álvarez",
           "Héctor Bermúdez",
-          "Adrián R. Sosa",
+          "Adrián Sosa",
           "Geyler Gracial",
           "Robert Suárez",
-          "Jonatan Gasulla",
+          "Jonathan Gasulla",
           "Osviel Hernández",
           "Samuel Alayo",
-          "Alexander T. Fraga",
+          "Alexander Fraga",
           "Ronaldo Herrera",
           "Yuriel Lagar",
-          "Mack Brayan Puentes",
+          "Mark P. Puentes",
           "Mario Sablón"
         ]
       },
@@ -463,7 +462,7 @@
       },
       "paletteStatus": "inspired_colorway_not_official_2026_jersey",
       "rosterCountListed": 32,
-      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
+      "rosterStatus": "Official roster announcement dated 2026-09-23; 32 players (3 C, 6 IF, 8 OF, 15 P); verify any later in-season changes."
     },
     {
       "id": "MTZ",
@@ -560,7 +559,7 @@
         "#171717",
         "#F5F4ED"
       ],
-      "rosterSource": "https://www.beisbolencuba.com/foros/serie-nacional-de-beisbol/serie-nacional-beisbol-toma-forma-propia.html",
+      "rosterSource": "https://www.baseballdecuba.com/cienfuegos-anuncia-su-nomina-para-la-65-serie-nacional-con-el-regreso-de-figuras-consagradas/",
       "players": {
         "catchers": [
           "Richel López",
@@ -635,13 +634,12 @@
       "stadium": "Augusto César Sandino",
       "zone": "Occidental",
       "group": "B",
-      "manager": "Ramón Moré",
       "palette": [
         "#F07822",
         "#191919",
         "#F6F3EC"
       ],
-      "rosterSource": "https://www.beisbolencuba.com/foros/serie-nacional-de-beisbol/serie-nacional-beisbol-toma-forma-propia.html",
+      "rosterSource": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/villa-clara.html",
       "players": {
         "catchers": [
           "Leonardo Montero",
@@ -959,7 +957,7 @@
       "stadium": "Julio Antonio Mella",
       "zone": "Oriental",
       "group": "C",
-      "manager": "Abeyci Pantoja",
+      "manager": "Abeicy Pantoja",
       "palette": [
         "#171717",
         "#C82C32",
@@ -1373,7 +1371,72 @@
       "secondary": "#C72C37",
       "trim": "#F4C542"
     },
-    "rosterStatus": "not_imported",
-    "note": "Importar convocatoria oficial del torneo elegido. No reutilizar automáticamente jugadores de la Serie Nacional: la selección cambia según fecha, elegibilidad y competición."
+    "rosterStatus": "Historical senior roster imported for the 2026 Central American and Caribbean Games in Santo Domingo; not a permanent roster for every Cuba tournament.",
+    "note": "Importar convocatoria oficial del torneo elegido. No reutilizar automáticamente jugadores de la Serie Nacional: la selección cambia según fecha, elegibilidad y competición.",
+    "defaultTournamentId": "SANTO_DOMINGO_2026",
+    "tournaments": [
+      {
+        "id": "SANTO_DOMINGO_2026",
+        "name": "Juegos Centroamericanos y del Caribe — Santo Domingo 2026",
+        "date": "2026-07",
+        "manager": "Germán Mesa Fresneda",
+        "rosterCount": 24,
+        "regulationInnings": 7,
+        "groups": {
+          "A": [
+            "Cuba",
+            "Curazao",
+            "Puerto Rico",
+            "República Dominicana"
+          ],
+          "B": [
+            "México",
+            "Panamá",
+            "Colombia",
+            "Nicaragua"
+          ]
+        },
+        "stadiums": [
+          "Estadio Quisqueya Juan Marichal",
+          "Estadio Número 3 del Centro Olímpico Juan Pablo Duarte"
+        ],
+        "roster": {
+          "pitchers": [
+            "Andy Vargas Lescaille",
+            "Frank Herrera Camejo",
+            "Armando A. Dueñas Moré",
+            "José I. Bermúdez García",
+            "Randy Cueto Pérez",
+            "Geonel Gutiérrez Jiménez",
+            "Fher Cejas Pérez",
+            "Raymond Figueredo Cruz",
+            "Yunieski García Vera",
+            "Yanquiel Mauris Gutiérrez",
+            "Yunier Batista Ramírez"
+          ],
+          "catchers": [
+            "Andrys Pérez García",
+            "Andy Cosme Oliva",
+            "Harold Vázquez Riso"
+          ],
+          "infielders": [
+            "Yoel Yanqui Vera",
+            "Yulieski Remón Tejada",
+            "Tailón Sánchez Díaz",
+            "Luis V. Mateo Terry",
+            "Henry Quintero Chávez",
+            "Jeison Martínez Rodríguez"
+          ],
+          "outfielders": [
+            "Yoelquis Gibert Steven",
+            "Leonel Moas Acevedo",
+            "Yasier A. González García",
+            "José A. Noroña Gándara"
+          ]
+        },
+        "rosterNotes": "La fuente de la lista registra a Brander Guevara como reemplazado antes del torneo por el zurdo Geonel Gutiérrez. El torneo se disputó en formato de siete entradas.",
+        "source": "https://www.baseballdecuba.com/xxv-juegos-centroamericanos-y-del-caribe-cuba-anuncia-su-equipo-para-santo-domingo-2026-con-la-mira-puesta-en-recuperar-el-trono/"
+      }
+    ]
   }
 }
