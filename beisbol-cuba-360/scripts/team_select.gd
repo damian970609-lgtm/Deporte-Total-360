@@ -163,7 +163,6 @@ func _update_mode(_index: int = -1) -> void:
 	cuba_note.visible = cuba_mode
 	if cuba_mode:
 		var national: Dictionary = database.get("nationalTeam", {})
-		var national: Dictionary = database.get("nationalTeam", {})
 		var tournaments: Array = national.get("tournaments", [])
 		var tournament: Dictionary = tournaments[0] if not tournaments.is_empty() else {}
 		var roster: Dictionary = tournament.get("roster", {})
