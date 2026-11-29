@@ -64,7 +64,7 @@ func _build_screen() -> void:
 	_add_heading(layout, "COMPETENCIA")
 	mode_selector = OptionButton.new()
 	mode_selector.add_item("65.ª Serie Nacional 2026-2027")
-	mode_selector.add_item("Selección Cuba — partido internacional")
+	mode_selector.add_item("Selección Cuba — Santo Domingo 2026")
 	mode_selector.item_selected.connect(_update_mode)
 	layout.add_child(mode_selector)
 
@@ -163,7 +163,15 @@ func _update_mode(_index: int = -1) -> void:
 	cuba_note.visible = cuba_mode
 	if cuba_mode:
 		var national: Dictionary = database.get("nationalTeam", {})
-		cuba_note.text = "La convocatoria oficial debe elegirse por torneo. Estado de la plantilla: pendiente de importar y verificar. Se iniciará con jugadores provisionales."
+		var national: Dictionary = database.get("nationalTeam", {})
+		var tournaments: Array = national.get("tournaments", [])
+		var tournament: Dictionary = tournaments[0] if not tournaments.is_empty() else {}
+		var roster: Dictionary = tournament.get("roster", {})
+		var player_count := 0
+		for group in roster.values():
+			if group is Array:
+				player_count += group.size()
+		cuba_note.text = "Convocatoria histórica cargada: Santo Domingo 2026 • %d jugadores • Mánager: %s. El partido actual todavía usa modelos 3D provisionales; la selección de titulares se conectará en la siguiente etapa." % [player_count, String(tournament.get("manager", "No confirmado"))]
 	else:
 		cuba_note.text = ""
 
