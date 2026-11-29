@@ -11,8 +11,8 @@ var half_inning := "ALTA"
 var outs := 0
 var balls := 0
 var strikes := 0
-var cuba_runs := 0
-var rival_runs := 0
+var away_runs := 0
+var home_runs := 0
 var bases := [false, false, false]
 var pitch_active := false
 var pitch_elapsed := 0.0
@@ -25,8 +25,15 @@ var ball: MeshInstance3D
 var status_label: Label
 var score_label: Label
 var count_label: Label
+var home_team_name := "Industriales"
+var away_team_name := "Matanzas"
+var stadium_name := "Latinoamericano"
 
 func _ready() -> void:
+	var root := get_tree().root
+	home_team_name = String(root.get_meta("match_home_name", "Industriales"))
+	away_team_name = String(root.get_meta("match_away_name", "Matanzas"))
+	stadium_name = String(root.get_meta("match_stadium_name", "Latinoamericano"))
 	_build_stadium()
 	_build_players()
 	_build_ball()
@@ -142,7 +149,7 @@ func _build_hud() -> void:
 	column.add_child(count_label)
 	status_label = Label.new()
 	status_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	status_label.text = "BÉISBOL CUBA 360° • Juego de exhibición"
+	status_label.text = "Estadio: " + stadium_name + " • " + home_team_name + " vs " + away_team_name
 	column.add_child(status_label)
 
 	var buttons := HBoxContainer.new()
@@ -208,10 +215,10 @@ func _resolve_hit() -> void:
 		_advance_runners(3)
 	else:
 		status_label.text = "¡Jonrón!"
-		cuba_runs += 1
+		_award_runs(1)
 		for occupied in bases:
 			if occupied:
-				cuba_runs += 1
+				_award_runs(1)
 		bases = [false, false, false]
 	_reset_count()
 	ball.position = pitch_start
@@ -222,12 +229,12 @@ func _advance_runners(distance: int) -> void:
 		if bases[i]:
 			var destination := i + distance
 			if destination >= 3:
-				cuba_runs += 1
+				_award_runs(1)
 			else:
 				bases[destination] = true
 			bases[i] = false
 	if distance >= 3:
-		cuba_runs += 1
+		_award_runs(1)
 	else:
 		bases[distance - 1] = true
 
@@ -246,11 +253,17 @@ func _check_three_outs() -> void:
 			inning += 1
 		if inning > 9:
 			game_over = true
-			status_label.text = "Final del juego. Cuba %d - Rival %d" % [cuba_runs, rival_runs]
+			status_label.text = "Final del juego. %s %d - %d %s" % [home_team_name, home_runs, away_runs, away_team_name]
+
+func _award_runs(amount: int) -> void:
+	if half_inning == "ALTA":
+		away_runs += amount
+	else:
+		home_runs += amount
 
 func _update_hud() -> void:
-	score_label.text = "CUBA  %d  -  %d  RIVAL     %s %d" % [cuba_runs, rival_runs, half_inning, inning]
-	count_label.text = "Bolas: %d    Strikes: %d    Outs: %d    Bases: %s" % [balls, strikes, outs, _bases_text()]
+	score_label.text = "%s  %d  -  %d  %s" % [home_team_name, home_runs, away_runs, away_team_name]
+	count_label.text = "%s %d  |  Bolas: %d  Strikes: %d  Outs: %d  Bases: %s" % [half_inning, inning, balls, strikes, outs, _bases_text()]
 
 func _bases_text() -> String:
 	var names: Array[String] = []
