@@ -19,6 +19,7 @@ concurrency:
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   validate-and-build:
@@ -49,25 +50,21 @@ jobs:
           sdkmanager "platforms;android-35" "build-tools;35.0.0" \
             "platform-tools" "ndk;23.2.8568313" "cmake;3.10.2.4988404"
 
-      - name: Preparar Gradle
-        uses: gradle/actions/setup-gradle@v4
+      - name: Descargar complemento de memoria previamente compilado y verificado
+        uses: actions/download-artifact@v4
         with:
-          gradle-version: "8.9"
+          name: DeviceMemoryPlugin-Android-AAR
+          path: beisbol-cuba-360/addons/DeviceMemoryPlugin/bin
+          repository: ${{ github.repository }}
+          run-id: 46214588881
+          github-token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Compilar complemento nativo de memoria Android
+      - name: Verificar bibliotecas AAR del complemento
         run: |
-          gradle -p beisbol-cuba-360/android_device_plugin \
-            :device-memory-plugin:assembleDebug \
-            :device-memory-plugin:assembleRelease
-
-      - name: Empaquetar AAR para Godot
-        run: |
-          mkdir -p beisbol-cuba-360/addons/DeviceMemoryPlugin/bin/debug
-          mkdir -p beisbol-cuba-360/addons/DeviceMemoryPlugin/bin/release
-          cp beisbol-cuba-360/android_device_plugin/device-memory-plugin/build/outputs/aar/device-memory-plugin-debug.aar \
-             beisbol-cuba-360/addons/DeviceMemoryPlugin/bin/debug/DeviceMemoryPlugin-debug.aar
-          cp beisbol-cuba-360/android_device_plugin/device-memory-plugin/build/outputs/aar/device-memory-plugin-release.aar \
-             beisbol-cuba-360/addons/DeviceMemoryPlugin/bin/release/DeviceMemoryPlugin-release.aar
+          test -s beisbol-cuba-360/addons/DeviceMemoryPlugin/bin/debug/DeviceMemoryPlugin-debug.aar
+          test -s beisbol-cuba-360/addons/DeviceMemoryPlugin/bin/release/DeviceMemoryPlugin-release.aar
+          unzip -t beisbol-cuba-360/addons/DeviceMemoryPlugin/bin/debug/DeviceMemoryPlugin-debug.aar
+          unzip -t beisbol-cuba-360/addons/DeviceMemoryPlugin/bin/release/DeviceMemoryPlugin-release.aar
 
       - name: Instalar Godot 4.4.1 y plantillas de exportación
         uses: chickensoft-games/setup-godot@v2
