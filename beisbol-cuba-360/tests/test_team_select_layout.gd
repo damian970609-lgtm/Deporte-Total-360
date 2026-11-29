@@ -22,7 +22,10 @@ func _run_layout_test() -> void:
 	await process_frame
 	await process_frame
 
-	var scroll := screen.get_node_or_null("CenterContainer/ScrollContainer") as ScrollContainer
+	var scroll := screen.find_child("ScrollContainer", true, false) as ScrollContainer
+	if scroll == null:
+		for child in screen.get_children():
+			print("Nodo de pantalla: ", child.name, " (", child.get_class(), ")")
 	_expect(scroll != null, "el menú debe contener su área desplazable")
 	if scroll != null:
 		_expect((scroll.size_flags_horizontal & Control.SIZE_EXPAND) != 0, "el área debe expandirse horizontalmente")
