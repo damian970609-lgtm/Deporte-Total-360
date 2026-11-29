@@ -1,0 +1,43 @@
+name: Validar Béisbol Cuba 360
+
+on:
+  push:
+    branches:
+      - main
+      - feature/beisbol-cuba-360-prototype
+    paths:
+      - "beisbol-cuba-360/**"
+      - ".github/workflows/validate-baseball-game.yml"
+  pull_request:
+    paths:
+      - "beisbol-cuba-360/**"
+      - ".github/workflows/validate-baseball-game.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-godot:
+    name: Importar y ejecutar proyecto Godot
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar Godot 4.4.1
+        uses: chickensoft-games/setup-godot@v2
+        with:
+          version: 4.4.1
+          use-dotnet: false
+          include-templates: false
+
+      - name: Verificar versión
+        run: godot --version
+
+      - name: Importar recursos y analizar proyecto
+        run: godot --headless --editor --path beisbol-cuba-360 --quit
+
+      - name: Iniciar pantalla principal sin interfaz gráfica
+        run: godot --headless --path beisbol-cuba-360 --quit-after 3
