@@ -5,6 +5,7 @@ config/name="Béisbol Cuba 360°"
 run/main_scene="res://scenes/team_select.tscn"
 config/features=PackedStringArray("4.4", "GL Compatibility")
 [display]
+window/handheld/orientation=0
 window/size/viewport_width=1280
 window/size/viewport_height=720
 window/size/window_width_override=960
@@ -21,5 +22,3 @@ DevicePerformance="*res://scripts/device_performance.gd"
 [editor_plugins]
 enabled=PackedStringArray("res://addons/DeviceMemoryPlugin/plugin.cfg")
 
-[display]
-window/handheld/orientation=1
