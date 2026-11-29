@@ -1,4 +1,4 @@
-name: Validar Béisbol Cuba 360
+name: Validar y compilar Béisbol Cuba 360
 
 on:
   push:
@@ -14,17 +14,20 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: validate-baseball-${{ github.event.pull_request.number || github.ref }}
+  group: baseball-android-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 permissions:
   contents: read
 
 jobs:
-  validate-godot:
-    name: Compilar complemento Android y validar Godot
+  validate-and-build:
+    name: Validar Godot y exportar APK Android
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
+    env:
+      ANDROID_HOME: /usr/local/lib/android/sdk
+      ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
@@ -41,15 +44,17 @@ jobs:
           packages: platform-tools
           accept-android-sdk-licenses: true
 
-      - name: Instalar plataforma Android 35
-        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+      - name: Instalar SDK, NDK y CMake requeridos
+        run: |
+          sdkmanager "platforms;android-35" "build-tools;35.0.0" \
+            "platform-tools" "ndk;23.2.8568313" "cmake;3.10.2.4988404"
 
       - name: Preparar Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.9"
 
-      - name: Compilar complemento de memoria Android
+      - name: Compilar complemento nativo de memoria Android
         run: |
           gradle -p beisbol-cuba-360/android_device_plugin \
             :device-memory-plugin:assembleDebug \
@@ -64,15 +69,35 @@ jobs:
           cp beisbol-cuba-360/android_device_plugin/device-memory-plugin/build/outputs/aar/device-memory-plugin-release.aar \
              beisbol-cuba-360/addons/DeviceMemoryPlugin/bin/release/DeviceMemoryPlugin-release.aar
 
-      - name: Instalar Godot 4.4.1
+      - name: Instalar Godot 4.4.1 y plantillas de exportación
         uses: chickensoft-games/setup-godot@v2
         with:
           version: 4.4.1
           use-dotnet: false
-          include-templates: false
+          include-templates: true
 
       - name: Verificar versión de Godot
         run: godot --version
+
+      - name: Configurar rutas Android para Godot
+        run: |
+          mkdir -p "$HOME/.config/godot" "$HOME/.android"
+          cat > "$HOME/.config/godot/editor_settings-4.tres" <<EOF
+          [gd_resource type="EditorSettings" format=3]
+
+          [resource]
+          export/android/android_sdk_path = "$ANDROID_SDK_ROOT"
+          export/android/java_sdk_path = "$JAVA_HOME"
+          EOF
+          if [ ! -f "$HOME/.android/debug.keystore" ]; then
+            keytool -genkeypair -v \
+              -keystore "$HOME/.android/debug.keystore" \
+              -storepass android \
+              -alias androiddebugkey \
+              -keypass android \
+              -dname "CN=Android Debug,O=Android,C=US" \
+              -keyalg RSA -keysize 2048 -validity 10000
+          fi
 
       - name: Importar recursos y analizar proyecto
         run: godot --headless --editor --path beisbol-cuba-360 --quit
@@ -86,7 +111,31 @@ jobs:
       - name: Iniciar pantalla principal sin interfaz gráfica
         run: godot --headless --path beisbol-cuba-360 --quit-after 3
 
-      - name: Guardar AAR generado
+      - name: Exportar APK Android de prueba
+        env:
+          GODOT_ANDROID_KEYSTORE_DEBUG_PATH: ${{ github.workspace }}/.android/debug.keystore
+          GODOT_ANDROID_KEYSTORE_DEBUG_USER: androiddebugkey
+          GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD: android
+        run: |
+          mkdir -p dist
+          godot --headless --path beisbol-cuba-360 \
+            --export-debug "Android" \
+            "$GITHUB_WORKSPACE/dist/Beisbol-Cuba-360-debug.apk"
+          test -s "$GITHUB_WORKSPACE/dist/Beisbol-Cuba-360-debug.apk"
+          unzip -t "$GITHUB_WORKSPACE/dist/Beisbol-Cuba-360-debug.apk"
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging \
+            "$GITHUB_WORKSPACE/dist/Beisbol-Cuba-360-debug.apk" | head -n 12
+          unzip -l "$GITHUB_WORKSPACE/dist/Beisbol-Cuba-360-debug.apk" | grep -E "lib/arm64-v8a/.*\.so" | head
+
+      - name: Publicar APK para descarga e instalación
+        uses: actions/upload-artifact@v4
+        with:
+          name: Beisbol-Cuba-360-Android-debug
+          path: dist/Beisbol-Cuba-360-debug.apk
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Publicar complemento Android compilado
         uses: actions/upload-artifact@v4
         with:
           name: DeviceMemoryPlugin-Android-AAR
