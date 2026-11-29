@@ -1,5 +1,4 @@
 extends Node
-class_name DevicePerformance
 
 signal profile_changed(profile: Dictionary)
 
