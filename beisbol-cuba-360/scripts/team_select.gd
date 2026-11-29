@@ -30,18 +30,13 @@ func _build_screen() -> void:
 	background.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	add_child(background)
 
-	var center := CenterContainer.new()
-	center.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	add_child(center)
-
+	# Attach the scroll area directly to the full-screen root Control. A CenterContainer
+	# can collapse its height on some Android viewport sizes and hide the whole menu.
 	var scroll := ScrollContainer.new()
+	scroll.name = "MenuScrollArea"
 	scroll.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	# CenterContainer manages its child geometry; explicitly expand the scroll area.
-	# Without these flags it can collapse to minimum size on Android, hiding the menu.
-	scroll.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
-	center.add_child(scroll)
+	add_child(scroll)
 
 	var panel := PanelContainer.new()
 	panel.custom_minimum_size = Vector2(320, 0)
