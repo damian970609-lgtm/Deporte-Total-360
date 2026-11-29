@@ -316,7 +316,7 @@
         "#32BBD0",
         "#F6F6F2"
       ],
-      "rosterSource": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/industriales.html",
+      "rosterSource": "https://radiococooficial.blogspot.com/2026/10/65-serie-nacional-aqui-el-roster.html",
       "players": {
         "catchers": [
           "Pedro Daniel Roque",
@@ -350,7 +350,7 @@
           "Juan Xavier Peñalver",
           "Raymond Figueredo",
           "Remberto Barreto",
-          "Rafael Orlando Perdomo",
+          "José Ernesto Pérez Morejón",
           "Frank Ernesto Herrera",
           "Reimi García",
           "Lismaay Ferrales",
@@ -381,7 +381,8 @@
       },
       "paletteStatus": "inspired_colorway_not_official_2026_jersey",
       "rosterCountListed": 32,
-      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
+      "rosterStatus": "Final roster reported on 2026-10-04: 32 players, four added during technical congress and one injury replacement. Verify later in-season changes.",
+      "manager": "Guillermo Carmona"
     },
     {
       "id": "MAY",
@@ -639,7 +640,7 @@
         "#191919",
         "#F6F3EC"
       ],
-      "rosterSource": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/villa-clara.html",
+      "rosterSource": "https://www.baseballdecuba.com/villa-clara-anuncia-su-nomina-para-la-65-serie-nacional/",
       "players": {
         "catchers": [
           "Leonardo Montero",
@@ -704,7 +705,8 @@
       },
       "paletteStatus": "inspired_colorway_not_official_2026_jersey",
       "rosterCountListed": 32,
-      "rosterStatus": "published initial roster snapshot; verify in-season changes before treating as current"
+      "rosterStatus": "Official roster announcement dated 2026-09-17: 32 players (3 C, 10 IF, 6 OF, 13 P); verify later in-season changes.",
+      "manager": "Ramón Moré"
     },
     {
       "id": "SSP",
