@@ -1,0 +1,1345 @@
+{
+  "schemaVersion": 1,
+  "gameTitle": "Béisbol Cuba 360°",
+  "season": {
+    "name": "65.ª Serie Nacional",
+    "season": "2026-2027",
+    "snapshotDate": "2026-11-28",
+    "regularSeasonGamesPerTeam": 44,
+    "rosterCap": 32,
+    "teams": 16,
+    "playoffQualifiers": 8,
+    "playoffFormat": "Sistema Page por zona; campeones zonales a final nacional al mejor de siete",
+    "pitchClockSeconds": 20,
+    "relieverMinimumBatters": 3,
+    "groupFormat": {
+      "western": {
+        "A": [
+          "PRI",
+          "ART",
+          "IJV",
+          "IND"
+        ],
+        "B": [
+          "MAY",
+          "MTZ",
+          "CFG",
+          "VCL"
+        ]
+      },
+      "eastern": {
+        "C": [
+          "SSP",
+          "CAV",
+          "CMG",
+          "LTU"
+        ],
+        "D": [
+          "HOL",
+          "GRA",
+          "SCU",
+          "GTM"
+        ]
+      }
+    },
+    "scheduleLogic": {
+      "sameGroupGames": 24,
+      "otherGroupSameZoneGames": 20,
+      "total": 44
+    }
+  },
+  "uniformDesignPolicy": {
+    "status": "game_concept_not_official_replica",
+    "homeBase": "#F5F4EE",
+    "awayBase": "#BFC4C8",
+    "alternativeBase": "team_primary",
+    "paletteSource": "Fan proposal published 2015; use only as inspiration. Team colours and actual jerseys vary by season. Verify season-specific photographs before calling a design exact.",
+    "homeStyle": "white jersey, team-colour wordmark and piping, white pants",
+    "awayStyle": "gray or team-colour jersey, contrasting wordmark, gray pants",
+    "note": "Original graphics and typography should be created for the game; do not extract copyrighted crests or copy protected apparel artwork without permission."
+  },
+  "teams": [
+    {
+      "id": "PRI",
+      "name": "Pinar del Río",
+      "nickname": "Vegueros",
+      "city": "Pinar del Río",
+      "stadium": "Capitán San Luis",
+      "zone": "Occidental",
+      "group": "A",
+      "manager": "Alfonso Urquiola",
+      "palette": [
+        "#176B3A",
+        "#F2C94C",
+        "#F5F4ED"
+      ],
+      "rosterSource": "https://www.beisbolencuba.com/foros/serie-nacional-de-beisbol/serie-nacional-beisbol-toma-forma-propia.html",
+      "players": {
+        "catchers": [
+          "Jorge Yoan Rojas",
+          "Yasiel Agete",
+          "Yordanis Ortega"
+        ],
+        "infielders": [
+          "Juan Carlos Arencibia",
+          "Tailon Sánchez",
+          "Rolando Martínez",
+          "Juan Manuel Pérez",
+          "Adriel Aldao",
+          "Marlon Moreno",
+          "Brayan Gálvez",
+          "Ricardo Cardoso",
+          "Brandon Mena"
+        ],
+        "outfielders": [
+          "Luis Pablo Acosta",
+          "Yoanis Moreno",
+          "Léster Benítez",
+          "Jesús Norley Arcia",
+          "Ronaldo Pérez",
+          "Lázaro Páez"
+        ],
+        "pitchers": [
+          "Yancarlos García",
+          "Gabriel Cantero",
+          "Frank Denis Blanco",
+          "Jenier Álvarez",
+          "Yosvani Martínez",
+          "Mario Luis del Hoyo",
+          "Leidel González",
+          "Osmar Forteza",
+          "Erly Casanova",
+          "Frank Abel Álvarez",
+          "Liván Moinelo",
+          "Raidel Martínez",
+          "Randy Martínez",
+          "Frank Luis Medina"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#176B3A",
+          "secondary": "#F2C94C",
+          "trim": "#F5F4ED"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#176B3A",
+          "secondary": "#F2C94C",
+          "trim": "#F5F4ED"
+        },
+        "alternate": {
+          "base": "#176B3A",
+          "primary": "#FFFFFF",
+          "secondary": "#F2C94C",
+          "trim": "#F5F4ED"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    },
+    {
+      "id": "ART",
+      "name": "Artemisa",
+      "nickname": "Cazadores",
+      "city": "Artemisa",
+      "stadium": "26 de Julio",
+      "zone": "Occidental",
+      "group": "A",
+      "manager": "Yulieski González",
+      "palette": [
+        "#C72D35",
+        "#F5F2EA",
+        "#A78BBF"
+      ],
+      "rosterSource": "https://www.baseballdecuba.com/artemisa-presenta-su-nomina-para-la-65-serie-nacional-con-el-reto-de-mantenerse-entre-los-cuatro-mejores/",
+      "players": {
+        "catchers": [
+          "Andy Cosme",
+          "Yadiel Ruíz",
+          "Roclan Caballero"
+        ],
+        "infielders": [
+          "José A. Jiménez",
+          "Dayán García",
+          "Dainel García",
+          "Dainel López",
+          "Cristian Hidalgo",
+          "Marlon Rodríguez",
+          "Maykol Sanabria",
+          "Noangelo Rivero",
+          "Armando Balaguer"
+        ],
+        "outfielders": [
+          "Yansué Moré",
+          "Osmel Solano",
+          "Lázaro D. Pérez",
+          "Yerardo Reyes",
+          "Carlos Calderón",
+          "Maikol Barroso",
+          "Anthony Sánchez"
+        ],
+        "pitchers": [
+          "Yuniesky García",
+          "Geonel Gutiérrez",
+          "José A. García",
+          "Israel Sánchez",
+          "Leonardo Ocle",
+          "Andy L. Pérez",
+          "Yankiel Pérez",
+          "Kevin Vega",
+          "Daniel García",
+          "Aniel López",
+          "Orlando Gómez",
+          "Yoshiel Guzmán",
+          "Luis E. García",
+          "Dayron Gener"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#C72D35",
+          "secondary": "#F5F2EA",
+          "trim": "#A78BBF"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#C72D35",
+          "secondary": "#F5F2EA",
+          "trim": "#A78BBF"
+        },
+        "alternate": {
+          "base": "#C72D35",
+          "primary": "#FFFFFF",
+          "secondary": "#F5F2EA",
+          "trim": "#A78BBF"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    },
+    {
+      "id": "IJV",
+      "name": "Isla de la Juventud",
+      "nickname": "Piratas",
+      "city": "Nueva Gerona",
+      "stadium": "Cristóbal Labra",
+      "zone": "Occidental",
+      "group": "A",
+      "manager": "Armando Johnson",
+      "palette": [
+        "#15191A",
+        "#32B7A6",
+        "#F4F1E8"
+      ],
+      "rosterSource": "https://www.baseballdecuba.com/isla-de-la-juventud-apuesta-por-una-profunda-renovacion-para-la-65-serie-nacional/",
+      "rosterStatus": "published_list_includes_29_names; confirm three remaining roster slots",
+      "players": {
+        "catchers": [
+          "César Vega",
+          "Misael Cañete",
+          "Ariel A. Morales"
+        ],
+        "infielders": [
+          "Boris Madrazo",
+          "Alexander Almarales",
+          "Andro Carreño",
+          "Luis Balón",
+          "Cristian Soulary",
+          "Alex Y. Figueroa",
+          "Leonel González",
+          "Osmel Lara"
+        ],
+        "outfielders": [
+          "Maikel Valdés",
+          "Frank D. González",
+          "Gabriel Valdés",
+          "Cristhian Figueredo",
+          "Hanly Verdecia"
+        ],
+        "pitchers": [
+          "Sair Sánchez",
+          "Yadier Garay",
+          "Javier Leyva",
+          "Yanly Palacios",
+          "Ángel Herrera",
+          "Yesnier Domínguez",
+          "Roberto Rodríguez",
+          "Erick M. Contreras",
+          "Ronnys Oliva",
+          "Dairon Solórzano",
+          "Luis M. Rodríguez",
+          "Leroy Corbalán",
+          "Roberto Escudero"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#15191A",
+          "secondary": "#32B7A6",
+          "trim": "#F4F1E8"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#15191A",
+          "secondary": "#32B7A6",
+          "trim": "#F4F1E8"
+        },
+        "alternate": {
+          "base": "#15191A",
+          "primary": "#FFFFFF",
+          "secondary": "#32B7A6",
+          "trim": "#F4F1E8"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    },
+    {
+      "id": "IND",
+      "name": "Industriales",
+      "nickname": "Leones / Azules",
+      "city": "La Habana",
+      "stadium": "Latinoamericano",
+      "zone": "Occidental",
+      "group": "A",
+      "manager": "Guillermo Carmona",
+      "palette": [
+        "#123B72",
+        "#32BBD0",
+        "#F6F6F2"
+      ],
+      "rosterSource": "https://radiococooficial.blogspot.com/2026/10/65-serie-nacional-aqui-el-roster.html",
+      "players": {
+        "catchers": [
+          "Pedro Daniel Roque",
+          "Yoangel La O",
+          "Brayan Javier González",
+          "Daniel Alejandro Fernández"
+        ],
+        "infielders": [
+          "Yasiel Santoya",
+          "Yasmani Tomás",
+          "Roberto Álvarez",
+          "Carlos Alberto Nieto",
+          "Maikol Poll",
+          "Ángel Alfredo Hechavarría",
+          "Andy de Armas"
+        ],
+        "outfielders": [
+          "Yaser Julio González",
+          "Ariel Hechavarría",
+          "José Luis Bring",
+          "Roque Tomás",
+          "Lázaro Armenteros"
+        ],
+        "pitchers": [
+          "Andy Vargas",
+          "Fher Cejas",
+          "Jordan Williams Bustamante",
+          "Carlos Manuel Cuesta",
+          "Giandy Gutiérrez",
+          "Misael Fonseca",
+          "Juan Xavier Peñalver",
+          "Raymond Figueredo",
+          "Remberto Barreto",
+          "Rafael Orlando Perdomo",
+          "Frank Ernesto Herrera",
+          "Reimi García",
+          "Lismaay Ferrales",
+          "Lázaro Corrales",
+          "Erick Cristhian González",
+          "Lee Andy Plumas"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#123B72",
+          "secondary": "#32BBD0",
+          "trim": "#F6F6F2"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#123B72",
+          "secondary": "#32BBD0",
+          "trim": "#F6F6F2"
+        },
+        "alternate": {
+          "base": "#123B72",
+          "primary": "#FFFFFF",
+          "secondary": "#32BBD0",
+          "trim": "#F6F6F2"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    },
+    {
+      "id": "MAY",
+      "name": "Mayabeque",
+      "nickname": "Huracanes",
+      "city": "San José de las Lajas",
+      "stadium": "Nelson Fernández",
+      "zone": "Occidental",
+      "group": "B",
+      "manager": "Osmel Cordero",
+      "palette": [
+        "#171717",
+        "#6E328E",
+        "#28834D"
+      ],
+      "rosterSource": "https://www.beisbolencuba.com/foros/serie-nacional-de-beisbol/serie-nacional-beisbol-toma-forma-propia.html",
+      "players": {
+        "catchers": [
+          "Lázaro Ponce",
+          "Jorge Luis Silva",
+          "Roicel Ceballo"
+        ],
+        "infielders": [
+          "Lázaro Martínez",
+          "Osbel Pacheco",
+          "Geiser Borroto",
+          "Xian Vega",
+          "Annier Fonseca",
+          "Mario Miranda"
+        ],
+        "outfielders": [
+          "Dennys Laza",
+          "Alexander Pozo",
+          "Frank Alfonso",
+          "Yoassan Guillén",
+          "Lázaro Hernández",
+          "Lázaro Capote",
+          "Carlos Carralero",
+          "Harold Rodríguez"
+        ],
+        "pitchers": [
+          "Yadián Martínez",
+          "José I. Bermúdez",
+          "Anyansel Álvarez",
+          "Héctor Bermúdez",
+          "Adrián R. Sosa",
+          "Geyler Gracial",
+          "Robert Suárez",
+          "Jonatan Gasulla",
+          "Osviel Hernández",
+          "Samuel Alayo",
+          "Alexander T. Fraga",
+          "Ronaldo Herrera",
+          "Yuriel Lagar",
+          "Mack Brayan Puentes",
+          "Mario Sablón"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#171717",
+          "secondary": "#6E328E",
+          "trim": "#28834D"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#171717",
+          "secondary": "#6E328E",
+          "trim": "#28834D"
+        },
+        "alternate": {
+          "base": "#171717",
+          "primary": "#FFFFFF",
+          "secondary": "#6E328E",
+          "trim": "#28834D"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    },
+    {
+      "id": "MTZ",
+      "name": "Matanzas",
+      "nickname": "Cocodrilos",
+      "city": "Matanzas",
+      "stadium": "Victoria de Girón",
+      "zone": "Occidental",
+      "group": "B",
+      "manager": "Armando Ferrer",
+      "palette": [
+        "#C62832",
+        "#F1C84B",
+        "#F7F4EC"
+      ],
+      "rosterSource": "https://www.baseballdecuba.com/matanzas-presenta-su-nomina-para-la-65-serie-nacional-con-el-reto-de-defender-la-corona/",
+      "players": {
+        "catchers": [
+          "Andrys Pérez",
+          "George A. Ponce",
+          "Yoandry Jiménez"
+        ],
+        "infielders": [
+          "Yariel Duque",
+          "Aníbal Medina",
+          "Adrián Pérez",
+          "Dayán Ibáñez",
+          "Anthony Navarro",
+          "Yamián González",
+          "Javier Pedroso",
+          "Maikol Morales"
+        ],
+        "outfielders": [
+          "Eduardo Blanco",
+          "José A. Noroña",
+          "Hanyelo Videt",
+          "Brayan Peña",
+          "José Pren",
+          "Dariel Rojo"
+        ],
+        "pitchers": [
+          "Yoennis Yera",
+          "Armando Dueñas",
+          "Yamichel Pérez",
+          "Noelvis Entenza",
+          "Renner Rivero",
+          "Naykel Cruz",
+          "Silvio Iturralde",
+          "Yosney García",
+          "Brian Reyes",
+          "David Martínez",
+          "Roilán Averhoff",
+          "Jean C. Lorenzo",
+          "Jorge I. Blanco",
+          "Shaiel Cruz",
+          "Luis M. Hernández"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#C62832",
+          "secondary": "#F1C84B",
+          "trim": "#F7F4EC"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#C62832",
+          "secondary": "#F1C84B",
+          "trim": "#F7F4EC"
+        },
+        "alternate": {
+          "base": "#C62832",
+          "primary": "#FFFFFF",
+          "secondary": "#F1C84B",
+          "trim": "#F7F4EC"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    },
+    {
+      "id": "CFG",
+      "name": "Cienfuegos",
+      "nickname": "Elefantes",
+      "city": "Cienfuegos",
+      "stadium": "5 de Septiembre",
+      "zone": "Occidental",
+      "group": "B",
+      "manager": "Yoandry Moya",
+      "palette": [
+        "#197548",
+        "#171717",
+        "#F5F4ED"
+      ],
+      "rosterSource": "https://www.beisbolencuba.com/foros/serie-nacional-de-beisbol/serie-nacional-beisbol-toma-forma-propia.html",
+      "players": {
+        "catchers": [
+          "Richel López",
+          "Pedro González",
+          "Edson Portela"
+        ],
+        "infielders": [
+          "Erisbel Arruebarrena",
+          "Luis Vicente Mateo",
+          "Erick Acevedo",
+          "José Manuel Oramas",
+          "Armando Padrón",
+          "Raúl Pérez",
+          "Antonio González",
+          "Yerislandy Moya",
+          "Inasay Ramírez"
+        ],
+        "outfielders": [
+          "Félix Rodríguez",
+          "Jorge Zúñiga",
+          "Luis Enrique González",
+          "Lester Trujillo",
+          "Leodanys Sarduy",
+          "Alberto Terry",
+          "Pavel Gómez"
+        ],
+        "pitchers": [
+          "Islay Sotolongo",
+          "Alex Pérez",
+          "Raikol Suárez",
+          "Yadiel Loyola",
+          "Pablo Ruiz",
+          "Kevin Hernández",
+          "Alexander Vargas",
+          "Yoelvis Leyva",
+          "Yeison Fernández",
+          "José Carlos Sarría",
+          "Kevin García",
+          "Kiurle González",
+          "Irasel González"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#197548",
+          "secondary": "#171717",
+          "trim": "#F5F4ED"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#197548",
+          "secondary": "#171717",
+          "trim": "#F5F4ED"
+        },
+        "alternate": {
+          "base": "#197548",
+          "primary": "#FFFFFF",
+          "secondary": "#171717",
+          "trim": "#F5F4ED"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    },
+    {
+      "id": "VCL",
+      "name": "Villa Clara",
+      "nickname": "Azucareros / Naranjas",
+      "city": "Santa Clara",
+      "stadium": "Augusto César Sandino",
+      "zone": "Occidental",
+      "group": "B",
+      "manager": "Ramón Moré",
+      "palette": [
+        "#F07822",
+        "#191919",
+        "#F6F3EC"
+      ],
+      "rosterSource": "https://www.beisbolencuba.com/foros/serie-nacional-de-beisbol/serie-nacional-beisbol-toma-forma-propia.html",
+      "players": {
+        "catchers": [
+          "Leonardo Montero",
+          "José Gómez",
+          "Jonathan Acosta"
+        ],
+        "infielders": [
+          "Cristian Rodríguez",
+          "Yonathan Moreno",
+          "Elicel Arrechavaleta",
+          "Ariel Díaz",
+          "Enmanuel Sañudo",
+          "Elio Álvarez",
+          "Ronaldo Pérez",
+          "Maikel Borrell",
+          "Cristian Cuéllar",
+          "Eduardo Suárez"
+        ],
+        "outfielders": [
+          "Osman Caruncho",
+          "Mailon Tomás Alonso",
+          "Cristian Moré",
+          "Luis Darío Sarduy",
+          "Víctor Bosch",
+          "Yosviel Pérez"
+        ],
+        "pitchers": [
+          "Randy Cueto",
+          "Osdany Rodríguez",
+          "Cristian Rojas",
+          "Darío Sarduy",
+          "Alain Sánchez",
+          "José Carlos Quesada",
+          "Raidel Alfonso",
+          "Dairon Casanova",
+          "Jorge Luis Braña",
+          "Omar David Pérez",
+          "Rubén Ortega",
+          "Maikel Pérez",
+          "Lennier Abreu"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#F07822",
+          "secondary": "#191919",
+          "trim": "#F6F3EC"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#F07822",
+          "secondary": "#191919",
+          "trim": "#F6F3EC"
+        },
+        "alternate": {
+          "base": "#F07822",
+          "primary": "#FFFFFF",
+          "secondary": "#191919",
+          "trim": "#F6F3EC"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    },
+    {
+      "id": "SSP",
+      "name": "Sancti Spíritus",
+      "nickname": "Gallos",
+      "city": "Sancti Spíritus",
+      "stadium": "José Antonio Huelga",
+      "zone": "Oriental",
+      "group": "C",
+      "manager": "Luisvany Meneses",
+      "palette": [
+        "#214A9A",
+        "#F2C542",
+        "#F6F3EC"
+      ],
+      "rosterSource": "https://www.baseballdecuba.com/frederich-cepeda-encabeza-a-sancti-spiritus-para-la-65-serie-nacional-nuevamente-compartira-equipo-con-su-hijo/",
+      "players": {
+        "catchers": [
+          "Yadiel Guerra",
+          "Alexei Febles",
+          "Osdani Llorente",
+          "Carlos Chávez"
+        ],
+        "infielders": [
+          "Rodolexis Moreno",
+          "Lázaro Fernández",
+          "Liuben Gallo",
+          "Enmanuel Rodríguez",
+          "Leandro Pérez",
+          "Derek Escobar",
+          "Roilán Ferro",
+          "Erién Sánchez"
+        ],
+        "outfielders": [
+          "Frederich Cepeda",
+          "Frederich Cepeda Jr.",
+          "Delvis Hernández",
+          "Cristopher Morgado",
+          "Dainel Froilán Fernández",
+          "Yean Carlos González"
+        ],
+        "pitchers": [
+          "José Isaías Grandales",
+          "Yankiel Mauri",
+          "Alex Guerra",
+          "Carlos Michel Benavides",
+          "José Eduardo Santos",
+          "Leonardo Gallardo",
+          "Yanieski Duardo",
+          "Yoanni Hernández",
+          "Daniel Reyes",
+          "Edgar Espinosa",
+          "Reicher Gómez",
+          "José Carlos Santos",
+          "Miguel Dávila",
+          "José Martínez"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#214A9A",
+          "secondary": "#F2C542",
+          "trim": "#F6F3EC"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#214A9A",
+          "secondary": "#F2C542",
+          "trim": "#F6F3EC"
+        },
+        "alternate": {
+          "base": "#214A9A",
+          "primary": "#FFFFFF",
+          "secondary": "#F2C542",
+          "trim": "#F6F3EC"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    },
+    {
+      "id": "CAV",
+      "name": "Ciego de Ávila",
+      "nickname": "Tigres",
+      "city": "Ciego de Ávila",
+      "stadium": "José Ramón Cepero",
+      "zone": "Oriental",
+      "group": "C",
+      "manager": "Franklin López",
+      "palette": [
+        "#171717",
+        "#ED7B24",
+        "#F5F2E8"
+      ],
+      "rosterSource": "https://www.baseballdecuba.com/ciego-de-avila-anuncia-su-equipo-para-la-65-serie-nacional/",
+      "players": {
+        "catchers": [
+          "Fernando de la Paz",
+          "Alfredo Ramos",
+          "Alexander Arriola"
+        ],
+        "infielders": [
+          "Jonathan Bridón",
+          "Reynaldo Valdivia",
+          "Ronaldo Castillo",
+          "Jorge L. Contreras",
+          "Osmany Linares",
+          "Danny López",
+          "Marcos Torres",
+          "George L. Contreras",
+          "Ernesto Delgado"
+        ],
+        "outfielders": [
+          "Alexander Jiménez",
+          "Asniel Jiménez",
+          "Cristian Pagarizabal",
+          "Brayan Romero",
+          "Reimy Coss",
+          "Ernesto Álvarez"
+        ],
+        "pitchers": [
+          "Kevin Soto",
+          "Yunier Batista",
+          "Juan G. Jova",
+          "Yonny Montero",
+          "Erisdel Martínez",
+          "Yankiel Yamayo",
+          "Yan C. Díaz",
+          "Diorlis Pérez",
+          "Denzell García",
+          "Yunier Soto",
+          "Kendry Machado",
+          "Sandro Zaldívar",
+          "Rodolfo Martínez",
+          "Néstor Hernández"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#171717",
+          "secondary": "#ED7B24",
+          "trim": "#F5F2E8"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#171717",
+          "secondary": "#ED7B24",
+          "trim": "#F5F2E8"
+        },
+        "alternate": {
+          "base": "#171717",
+          "primary": "#FFFFFF",
+          "secondary": "#ED7B24",
+          "trim": "#F5F2E8"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    },
+    {
+      "id": "CMG",
+      "name": "Camagüey",
+      "nickname": "Toros",
+      "city": "Camagüey",
+      "stadium": "Cándido González",
+      "zone": "Oriental",
+      "group": "C",
+      "manager": "Miguel Borroto",
+      "palette": [
+        "#6B2E85",
+        "#B84435",
+        "#F5F1E8"
+      ],
+      "rosterSource": "https://www.baseballdecuba.com/camaguey-anuncia-su-nomina-para-la-65-serie-nacional-con-miguel-borroto-de-regreso/",
+      "players": {
+        "catchers": [
+          "Yasmani Velázquez",
+          "Hubert Sánchez",
+          "Carlos Matos",
+          "Yan R. Pomares"
+        ],
+        "infielders": [
+          "Alexander Ayala",
+          "Yordanis Samón",
+          "Reynaldo Almanza",
+          "Yuri Fernández",
+          "Yonathan Martínez",
+          "Kevin Tejada",
+          "Leonardo Casado",
+          "Yosbel Pérez"
+        ],
+        "outfielders": [
+          "Leonel Moas",
+          "Roberto Acevedo",
+          "Rafael Álvarez",
+          "Cristian Martínez",
+          "Misael Thompson"
+        ],
+        "pitchers": [
+          "Dariel Góngora",
+          "Riquelme Odelín",
+          "Yonimiller Mendoza",
+          "Juan R. Lugo",
+          "Yasel Labrada",
+          "Edgar Suárez",
+          "Dayán Navas",
+          "Sammy Millet",
+          "Abel Bejerano",
+          "Omar Díaz",
+          "Leandro Suárez",
+          "Raidel Rodríguez",
+          "Albert Valladares",
+          "Fernando Betanzo",
+          "Luis M. Vázquez"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#6B2E85",
+          "secondary": "#B84435",
+          "trim": "#F5F1E8"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#6B2E85",
+          "secondary": "#B84435",
+          "trim": "#F5F1E8"
+        },
+        "alternate": {
+          "base": "#6B2E85",
+          "primary": "#FFFFFF",
+          "secondary": "#B84435",
+          "trim": "#F5F1E8"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    },
+    {
+      "id": "LTU",
+      "name": "Las Tunas",
+      "nickname": "Leñadores",
+      "city": "Las Tunas",
+      "stadium": "Julio Antonio Mella",
+      "zone": "Oriental",
+      "group": "C",
+      "manager": "Abeyci Pantoja",
+      "palette": [
+        "#171717",
+        "#C82C32",
+        "#24569B"
+      ],
+      "rosterSource": "https://www.baseballdecuba.com/las-tunas-apuesta-por-velocidad-y-juventud-para-la-65-serie-nacional/",
+      "players": {
+        "catchers": [
+          "Yosvani Alarcón",
+          "Deismel Hurtado",
+          "Yerlandy Damas"
+        ],
+        "infielders": [
+          "Roberto S. Baldoquín",
+          "Jean L. Baldoquín",
+          "Luis A. Pérez",
+          "Henry Quintero",
+          "Norge Torres",
+          "Yor A. Alarcón",
+          "Yanier León",
+          "Cristopher Vázquez"
+        ],
+        "outfielders": [
+          "Yuniesky Larduet",
+          "Héctor Castillo",
+          "Yassel Izaguirre",
+          "Danny Luaces",
+          "Maikel Y. Molina",
+          "Dairon M. Suárez",
+          "Leonardo Joseph",
+          "Yudier Rondón"
+        ],
+        "pitchers": [
+          "Eliander Bravo",
+          "Alberto P. Civil",
+          "Keniel Ferráz",
+          "Rodolfo Díaz",
+          "Anier Pérez",
+          "Yosbel Cancio",
+          "Eldi Velázquez",
+          "Darbys Leyva",
+          "Eloy Borrego",
+          "Andier Reyes",
+          "Sergio Fernández",
+          "Steven Rodríguez",
+          "Geobany Rodríguez"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#171717",
+          "secondary": "#C82C32",
+          "trim": "#24569B"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#171717",
+          "secondary": "#C82C32",
+          "trim": "#24569B"
+        },
+        "alternate": {
+          "base": "#171717",
+          "primary": "#FFFFFF",
+          "secondary": "#C82C32",
+          "trim": "#24569B"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    },
+    {
+      "id": "HOL",
+      "name": "Holguín",
+      "nickname": "Cachorros",
+      "city": "Holguín",
+      "stadium": "Calixto García",
+      "zone": "Oriental",
+      "group": "D",
+      "manager": "Lugdis Pineda",
+      "palette": [
+        "#22549A",
+        "#171717",
+        "#F4F2EB"
+      ],
+      "rosterSource": "https://www.baseballdecuba.com/holguin-presenta-su-nomina-para-la-65-serie-nacional-con-la-mira-puesta-en-los-playoffs/",
+      "players": {
+        "catchers": [
+          "Nelson Batista",
+          "Jolber Naranjo",
+          "Carlos Barrabí Jr.",
+          "Adriano López"
+        ],
+        "infielders": [
+          "Michel Gorguet",
+          "Lázaro Cedeño",
+          "Christian Arévalo",
+          "Ernesto Torres",
+          "Luis R. Domínguez",
+          "Adriel Hechavarría",
+          "Yulián Concepción",
+          "Richard Oliva",
+          "Lázaro Thompson"
+        ],
+        "outfielders": [
+          "Yasiel A. González",
+          "Andrys Agüero",
+          "Edward Magaña",
+          "Rolando Veranes",
+          "Arley Poll"
+        ],
+        "pitchers": [
+          "Carlos Santiesteban",
+          "Wilson Paredes",
+          "Rubén Rodríguez",
+          "Frank Navarro",
+          "Michel Cabrera",
+          "José A. Sánchez",
+          "Jesús E. Pérez",
+          "Jesús Quintán",
+          "Orleydis Cuba",
+          "Adrew Valido",
+          "Dairián Batista",
+          "Luis D. Rodríguez",
+          "Luis S. Caser",
+          "Ramiro Rodríguez"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#22549A",
+          "secondary": "#171717",
+          "trim": "#F4F2EB"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#22549A",
+          "secondary": "#171717",
+          "trim": "#F4F2EB"
+        },
+        "alternate": {
+          "base": "#22549A",
+          "primary": "#FFFFFF",
+          "secondary": "#171717",
+          "trim": "#F4F2EB"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    },
+    {
+      "id": "GRA",
+      "name": "Granma",
+      "nickname": "Alazanes",
+      "city": "Bayamo",
+      "stadium": "Mártires de Barbados",
+      "zone": "Oriental",
+      "group": "D",
+      "manager": "Marcos Naranjo",
+      "palette": [
+        "#214E8B",
+        "#C62C34",
+        "#F4F1E9"
+      ],
+      "rosterSource": "https://www.baseballdecuba.com/granma-presenta-su-nomina-para-la-65-serie-nacional-con-la-mirada-puesta-en-recuperar-protagonismo/",
+      "players": {
+        "catchers": [
+          "Gumersindo Cisneros",
+          "Yosbany Sánchez",
+          "Robert Morales"
+        ],
+        "infielders": [
+          "Guillermo Avilés",
+          "Pedro Almeida",
+          "Yulieski Remón",
+          "Osvaldo Abreu",
+          "Leonardo Alarcón",
+          "Damián Moreno",
+          "Dacel Torres",
+          "Dariel Cabrera"
+        ],
+        "outfielders": [
+          "Alfredo Despaigne",
+          "Roel Santos",
+          "Alexquemer Sánchez",
+          "Darián Palma",
+          "Ernesto Pérez",
+          "Yordan Rivas",
+          "Dayron Blanco"
+        ],
+        "pitchers": [
+          "César García",
+          "José Rodríguez",
+          "Yoel Mojena",
+          "Sammy Benítez",
+          "Juan D. Pérez",
+          "Alexei Ricardo",
+          "Manuel Frómeta",
+          "Leandro D. Bellas",
+          "Yurisén Blanco",
+          "Railan Santana",
+          "Pedro Molina",
+          "Julio Rodríguez",
+          "Yurisel Rivera",
+          "Yurisan Tamayo"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#214E8B",
+          "secondary": "#C62C34",
+          "trim": "#F4F1E9"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#214E8B",
+          "secondary": "#C62C34",
+          "trim": "#F4F1E9"
+        },
+        "alternate": {
+          "base": "#214E8B",
+          "primary": "#FFFFFF",
+          "secondary": "#C62C34",
+          "trim": "#F4F1E9"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    },
+    {
+      "id": "SCU",
+      "name": "Santiago de Cuba",
+      "nickname": "Avispas",
+      "city": "Santiago de Cuba",
+      "stadium": "Guillermón Moncada",
+      "zone": "Oriental",
+      "group": "D",
+      "manager": "Idalberto Lamothe",
+      "palette": [
+        "#171717",
+        "#C8242E",
+        "#F6F3EA"
+      ],
+      "rosterSource": "https://www.baseballdecuba.com/santiago-de-cuba-anuncia-su-nomina-para-la-65-serie-nacional-con-la-mira-puesta-en-el-noveno-titulo/",
+      "players": {
+        "catchers": [
+          "Harold Vázquez",
+          "Alexánder Llánes",
+          "José Téllez"
+        ],
+        "infielders": [
+          "Yoel Yanqui",
+          "Eduardo García",
+          "Edilse Silva",
+          "Samuel Matos",
+          "Jeison Martínez",
+          "Andy Rodríguez",
+          "Marcos Belén",
+          "Euclides Pérez",
+          "Adriel Labrada",
+          "Yordis Perera"
+        ],
+        "outfielders": [
+          "Yoelkis Guibert",
+          "Luis O. Veranes",
+          "Francisco Martínez",
+          "José L. Gutiérrez",
+          "Carlos Monier",
+          "Amaury Zamora",
+          "Yordanis Lamothe"
+        ],
+        "pitchers": [
+          "Danny Betancourt",
+          "Osvaldo Acuña",
+          "Yosmel Garcés",
+          "Eider Y. Pérez",
+          "Kevin Coroneaux",
+          "José Barbosa",
+          "Luis M. Despaigne",
+          "Jonny K. Téllez",
+          "Rafael Castillo",
+          "Osmel Valdéz",
+          "Marlon Rubalcaba",
+          "Alejandro Bisset"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#171717",
+          "secondary": "#C8242E",
+          "trim": "#F6F3EA"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#171717",
+          "secondary": "#C8242E",
+          "trim": "#F6F3EA"
+        },
+        "alternate": {
+          "base": "#171717",
+          "primary": "#FFFFFF",
+          "secondary": "#C8242E",
+          "trim": "#F6F3EA"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    },
+    {
+      "id": "GTM",
+      "name": "Guantánamo",
+      "nickname": "Indios",
+      "city": "Guantánamo",
+      "stadium": "Nguyen Van Troi",
+      "zone": "Oriental",
+      "group": "D",
+      "manager": "Jesús Ruíz",
+      "palette": [
+        "#171717",
+        "#F1C440",
+        "#F5F3EC"
+      ],
+      "rosterSource": "https://www.baseballdecuba.com/guantanamo-apuesta-por-nueva-direccion-para-dejar-atras-el-sotano-en-la-65-serie-nacional/",
+      "players": {
+        "catchers": [
+          "Carlos Suárez",
+          "Leonaro Romero",
+          "Brian Martínez"
+        ],
+        "infielders": [
+          "Robert L. Delgado",
+          "Andrés de la Cruz",
+          "Luis A. Sánchez",
+          "Alexis Laborde Jr.",
+          "Yoelkis Baró",
+          "Leovanis Brooks",
+          "Yeimer Félix",
+          "Wilmer Moreira",
+          "Eider Frómeta",
+          "Héctor Basulto"
+        ],
+        "outfielders": [
+          "Leonelkis Escalante",
+          "Danger Casi",
+          "Ariel Benavides Jr.",
+          "Biorgelis Roque",
+          "Raúl Hechavarría"
+        ],
+        "pitchers": [
+          "Enyer Fernández",
+          "Joel Tejeda",
+          "Yoandro Daudinot",
+          "Fernando Sánchez",
+          "Álvaro D. Savón",
+          "Damián Bello",
+          "Lander Moreira",
+          "Lester Castro",
+          "Aurelio Delgado",
+          "Ronielkis Ferrán",
+          "Cristhian Labrada",
+          "Yoán Carcasés",
+          "Ariolvis Cobas",
+          "Emilio Salazar"
+        ]
+      },
+      "uniform": {
+        "home": {
+          "base": "#F5F4EE",
+          "primary": "#171717",
+          "secondary": "#F1C440",
+          "trim": "#F5F3EC"
+        },
+        "away": {
+          "base": "#BFC4C8",
+          "primary": "#171717",
+          "secondary": "#F1C440",
+          "trim": "#F5F3EC"
+        },
+        "alternate": {
+          "base": "#171717",
+          "primary": "#FFFFFF",
+          "secondary": "#F1C440",
+          "trim": "#F5F3EC"
+        }
+      },
+      "paletteStatus": "inspired_colorway_not_official_2026_jersey"
+    }
+  ],
+  "nationalTeam": {
+    "id": "CUB",
+    "name": "Selección Cuba",
+    "nickname": "Equipo Cuba",
+    "homeUniform": {
+      "base": "#F5F4EE",
+      "primary": "#C72C37",
+      "secondary": "#174B87",
+      "trim": "#F4C542"
+    },
+    "awayUniform": {
+      "base": "#174B87",
+      "primary": "#F5F4EE",
+      "secondary": "#C72C37",
+      "trim": "#F4C542"
+    },
+    "rosterStatus": "not_imported",
+    "note": "Importar convocatoria oficial del torneo elegido. No reutilizar automáticamente jugadores de la Serie Nacional: la selección cambia según fecha, elegibilidad y competición."
+  }
+}
