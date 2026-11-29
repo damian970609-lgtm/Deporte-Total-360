@@ -28,14 +28,17 @@
 - Editable data packs with source and licensing notes.
 
 ## M4 — Realistic presentation (reference and asset pipeline documented)
-- Original/licensed player models, uniforms and animations.\n- Create all 16 home parks with team-specific dimensions and visual details; load only the selected park per match.\n- Use crowd instancing, LOD and asset variants for low/balanced/high profiles.
+- Original/licensed player models, uniforms and animations.
+- Create all 16 home parks with team-specific dimensions and visual details; load only the selected park per match.
+- Use crowd instancing, LOD and asset variants for low/balanced/high profiles.
 - Stadium environments, crowd, lighting, sound and Spanish commentary.
 - Camera presets and graphics settings.
 
 ## M5 — Android release
 - Android export preset and reproducible GitHub Actions build.
 - Signed release APK/AAB after signing credentials are configured securely.
-- Performance profiling and device testing, including low-memory Android phones.\n- Validate memory-class behavior, low-memory callbacks, sustained FPS, heat and scene changes on at least three device tiers.
+- Performance profiling and device testing, including low-memory Android phones.
+- Validate memory-class behavior, low-memory callbacks, sustained FPS, heat and scene changes on at least three device tiers.
 
 ## Verification gates
 Each milestone must pass project import/startup, gameplay tests for rules affected, and a release build check before being marked complete.
