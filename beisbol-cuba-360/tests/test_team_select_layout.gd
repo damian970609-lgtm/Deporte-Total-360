@@ -22,10 +22,9 @@ func _run_layout_test() -> void:
 	await process_frame
 	await process_frame
 
-	var scroll := screen.find_child("ScrollContainer", true, false) as ScrollContainer
+	var scroll := _find_scroll_container(screen)
 	if scroll == null:
-		for child in screen.get_children():
-			print("Nodo de pantalla: ", child.name, " (", child.get_class(), ")")
+		_print_tree(screen, 0)
 	_expect(scroll != null, "el menú debe contener su área desplazable")
 	if scroll != null:
 		_expect((scroll.size_flags_horizontal & Control.SIZE_EXPAND) != 0, "el área debe expandirse horizontalmente")
@@ -44,3 +43,17 @@ func _expect(condition: bool, message: String) -> void:
 	if not condition:
 		failures += 1
 		push_error("FAIL: " + message)
+
+func _find_scroll_container(node: Node) -> ScrollContainer:
+	if node is ScrollContainer:
+		return node as ScrollContainer
+	for child in node.get_children():
+		var found := _find_scroll_container(child)
+		if found != null:
+			return found
+	return null
+
+func _print_tree(node: Node, depth: int) -> void:
+	print("  ".repeat(depth), node.get_class(), " name=", node.name)
+	for child in node.get_children():
+		_print_tree(child, depth + 1)
