@@ -13,6 +13,7 @@ Incluye:
 - Nóminas iniciales publicadas para los 16 equipos, con incidencias de verificación señaladas.
 - Convocatoria histórica de 24 jugadores de Cuba para Santo Domingo 2026.
 - Pantalla inicial para escoger Serie Nacional o selección Cuba y equipo local/visitante.
+- Motor de reglas aislado para bolas, strikes, fouls, walks, golpes, hits, outs, bases, entradas extras y walk-off; incluye pruebas automatizadas.
 - Prototipo 3D básico con campo provisional, jugadores temporales, pelota, marcador y botones de LANZAR/BATEAR.
 - Documentación del modelo de jugabilidad clásica y hoja de ruta.
 
@@ -36,7 +37,7 @@ Los datos no son un feed oficial en tiempo real. Nóminas y uniformes deben actu
 
 ## Limitaciones actuales
 
-No es todavía un juego completo ni un APK instalable. El estadio y los jugadores usan geometría provisional; el motor actual no tiene reglas completas, IA defensiva, animaciones, estadística completa, modelos de uniformes, audio, guardado ni exportación Android configurada. La convocatoria de Cuba se conserva como roster histórico de Santo Domingo 2026; no se presenta como selección permanente.
+El flujo de GitHub Actions importa el proyecto, ejecuta pruebas de reglas y arranca la escena en modo headless cuando se activa. No se ha confirmado una ejecución de CI para esta revisión.\n\nNo es todavía un juego completo ni un APK instalable. El estadio y los jugadores usan geometría provisional; el motor actual no tiene reglas completas, IA defensiva, animaciones, estadística completa, modelos de uniformes, audio, guardado ni exportación Android configurada. La convocatoria de Cuba se conserva como roster histórico de Santo Domingo 2026; no se presenta como selección permanente.
 
 ## Próximos hitos
 
