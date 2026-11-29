@@ -13,6 +13,8 @@ var home_heading: Label
 var away_heading: Label
 var cuba_note: Label
 var rival_input: LineEdit
+var quality_selector: OptionButton
+var quality_detail: Label
 
 func _ready() -> void:
 	database = TeamCatalogScript.load_database()
@@ -90,6 +92,20 @@ func _build_screen() -> void:
 	cuba_note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	layout.add_child(cuba_note)
 
+	_add_heading(layout, "CALIDAD GRÁFICA")
+	quality_selector = OptionButton.new()
+	quality_selector.add_item("Automática — según RAM del teléfono")
+	quality_selector.add_item("Baja")
+	quality_selector.add_item("Equilibrada")
+	quality_selector.add_item("Alta")
+	quality_selector.add_item("Ultra")
+	quality_selector.select(DevicePerformance.selected_mode)
+	quality_selector.item_selected.connect(_on_quality_selected)
+	layout.add_child(quality_selector)
+	quality_detail = _detail_label()
+	quality_detail.text = "La calidad se ajustará a la memoria disponible y al rendimiento durante el partido."
+	layout.add_child(quality_detail)
+
 	rival_input = LineEdit.new()
 	rival_input.placeholder_text = "Nombre del rival internacional"
 	rival_input.text = "Rival internacional"
@@ -112,6 +128,10 @@ func _build_screen() -> void:
 	footer.add_theme_font_size_override("font_size", 12)
 	footer.add_theme_color_override("font_color", Color("#98A5B5"))
 	layout.add_child(footer)
+
+func _on_quality_selected(index: int) -> void:
+	DevicePerformance.set_quality_mode(index)
+	quality_detail.text = "Perfil activo: " + String(DevicePerformance.current_profile.get("name", "Automático"))
 
 func _add_heading(parent: VBoxContainer, text_value: String) -> Label:
 	var label := Label.new()
