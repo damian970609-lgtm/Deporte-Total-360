@@ -20,6 +20,11 @@ func _initialize() -> void:
 		push_error("BASEBALL RULES TESTS: %d failure(s)" % failures)
 	quit(0 if failures == 0 else 1)
 
+func _set_bases(rules, values: Array) -> void:
+	rules.bases.clear()
+	for value in values:
+		rules.bases.append(bool(value))
+
 func _expect(condition: bool, message: String) -> void:
 	if not condition:
 		failures += 1
@@ -54,7 +59,7 @@ func _test_two_strike_bunt_foul_is_an_out() -> void:
 
 func _test_loaded_walk_scores_exactly_one_run() -> void:
 	var rules = Rules.new()
-	rules.bases = [true, true, true]
+	_set_bases(rules, [true, true, true])
 	rules.apply_pitch("ball")
 	rules.apply_pitch("ball")
 	rules.apply_pitch("ball")
@@ -63,13 +68,13 @@ func _test_loaded_walk_scores_exactly_one_run() -> void:
 
 func _test_single_moves_runner_from_third_home() -> void:
 	var rules = Rules.new()
-	rules.bases = [false, false, true]
+	_set_bases(rules, [false, false, true])
 	rules.record_hit(1)
 	_expect(rules.away_runs == 1 and rules.bases == [true, false, false], "single scores runner from third and places batter on first")
 
 func _test_three_outs_switch_sides_and_clear_bases() -> void:
 	var rules = Rules.new()
-	rules.bases = [true, false, true]
+	_set_bases(rules, [true, false, true])
 	rules.record_out()
 	rules.record_out()
 	rules.record_out()
@@ -81,7 +86,7 @@ func _test_three_outs_switch_sides_and_clear_bases() -> void:
 
 func _test_home_run_scores_batter_and_all_runners() -> void:
 	var rules = Rules.new()
-	rules.bases = [true, true, true]
+	_set_bases(rules, [true, true, true])
 	rules.record_hit(4)
 	_expect(rules.away_runs == 4 and rules.bases == [false, false, false], "grand slam scores four and clears the bases")
 
@@ -100,6 +105,6 @@ func _test_bottom_of_ninth_walkoff_ends_game() -> void:
 	var rules = Rules.new()
 	rules.inning = 9
 	rules.half = "bottom"
-	rules.bases = [false, false, true]
+	_set_bases(rules, [false, false, true])
 	rules.record_hit(1)
 	_expect(rules.home_runs == 1 and rules.game_over, "bottom of ninth walk-off ends the game immediately")
