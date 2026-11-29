@@ -47,7 +47,7 @@ jobs:
 
       - name: Instalar SDK, NDK y CMake requeridos
         run: |
-          sdkmanager "platforms;android-35" "build-tools;35.0.0" \
+          sdkmanager "platforms;android-34" "build-tools;34.0.0" "platforms;android-35" "build-tools;35.0.0" \
             "platform-tools" "ndk;23.2.8568313" "cmake;3.10.2.4988404"
 
       - name: Descargar complemento de memoria previamente compilado y verificado
