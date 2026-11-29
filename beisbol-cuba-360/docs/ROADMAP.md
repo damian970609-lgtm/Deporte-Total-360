@@ -1,14 +1,16 @@
 # Roadmap
 
-## M0 — Playable prototype (in progress)
+## M0 — Playable prototype (in progress; first menu and data added)
 - 3D field, provisional players and ball.
 - Touch launch/swing loop.
 - Basic score/count HUD.
-- Validate project syntax and startup in Godot 4.4.
+- Team selection menu and team catalog loader.
+- Headless Godot validation workflow and rule regression script added; CI result pending.
 
-## M1 — Baseball rules
-- Correct force plays, foul balls, walks, strikeouts, hits, outs and scoring.
-- Base-running and inning transition tests.
+## M1 — Baseball rules (foundation started)
+- Initial isolated rules engine implemented for balls, strikes, fouls, walks, hit by pitch, basic hits, home runs, outs, inning transitions, extra innings and walk-off endings.
+- Expand force plays, tag-ups, sacrifice flies, double plays, dropped third strike, interference and other edge cases.
+- Initial regression tests added; integrate the rules engine into animated match gameplay and expand runner/inning tests.
 - Separate rule engine from scene presentation.
 
 ## M2 — Full controls
