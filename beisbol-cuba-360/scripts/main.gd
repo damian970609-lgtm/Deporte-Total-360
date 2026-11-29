@@ -28,12 +28,19 @@ var count_label: Label
 var home_team_name := "Industriales"
 var away_team_name := "Matanzas"
 var stadium_name := "Latinoamericano"
+var home_team_id := "IND"
+var away_team_id := "MTZ"
+var home_team_color := Color("#123B72")
+var away_team_color := Color("#C62832")
 
 func _ready() -> void:
 	var root := get_tree().root
 	home_team_name = String(root.get_meta("match_home_name", "Industriales"))
 	away_team_name = String(root.get_meta("match_away_name", "Matanzas"))
 	stadium_name = String(root.get_meta("match_stadium_name", "Latinoamericano"))
+	home_team_id = String(root.get_meta("match_home_team_id", "IND"))
+	away_team_id = String(root.get_meta("match_away_team_id", "MTZ"))
+	_load_team_colors()
 	_build_stadium()
 	_build_players()
 	_build_ball()
@@ -62,6 +69,30 @@ func _process(delta: float) -> void:
 			ball_in_play = false
 			_resolve_hit()
 
+func _load_team_colors() -> void:
+	if home_team_id == "CUB":
+		home_team_color = Color("#C72C37")
+		away_team_color = Color("#174B87")
+		return
+	var file := FileAccess.open("res://data/serie_nacional_2026_27.json", FileAccess.READ)
+	if file == null:
+		return
+	var parsed: Variant = JSON.parse_string(file.get_as_text())
+	if typeof(parsed) != TYPE_DICTIONARY:
+		return
+	var team_data: Array = parsed.get("teams", [])
+	for team_variant in team_data:
+		if typeof(team_variant) != TYPE_DICTIONARY:
+			continue
+		var team: Dictionary = team_variant
+		var uniform: Dictionary = team.get("uniform", {})
+		var home_uniform: Dictionary = uniform.get("home", {})
+		var away_uniform: Dictionary = uniform.get("away", {})
+		if String(team.get("id", "")) == home_team_id:
+			home_team_color = Color(String(home_uniform.get("primary", "#123B72")))
+		if String(team.get("id", "")) == away_team_id:
+			away_team_color = Color(String(away_uniform.get("primary", "#C62832")))
+
 func _build_stadium() -> void:
 	var world := WorldEnvironment.new()
 	var env := Environment.new()
@@ -83,6 +114,8 @@ func _build_stadium() -> void:
 	var sun := DirectionalLight3D.new()
 	sun.rotation_degrees = Vector3(-48, -25, 0)
 	sun.light_energy = 1.2
+	sun.shadow_enabled = true
+	sun.add_to_group("dynamic_shadow_light")
 	add_child(sun)
 
 	_box("Jardines", Vector3(0, -0.35, 0), Vector3(46, 0.5, 48), _material(GREEN))
@@ -97,13 +130,16 @@ func _build_stadium() -> void:
 		_box("Gradas", Vector3(x, 3, -25), Vector3(5.5, 5, 2), _material(Color("#24384e")))
 
 func _build_players() -> void:
-	_player("Lanzador", Vector3(0, 0.9, -0.8), BLUE)
-	_player("Bateador", Vector3(1.2, 0.9, 7.4), RED)
-	_player("Receptor", Vector3(0, 0.8, 10), BLUE)
-	_player("Primera base", Vector3(6.5, 0.8, 2.5), BLUE)
-	_player("Segunda base", Vector3(1, 0.8, -3.8), BLUE)
-	_player("Tercera base", Vector3(-6.5, 0.8, 2.5), BLUE)
-	_player("Jardinero central", Vector3(0, 0.8, -15), BLUE)
+	_player("Lanzador", Vector3(0, 0.9, -0.8), home_team_color)
+	_player("Bateador", Vector3(1.2, 0.9, 7.4), away_team_color)
+	_player("Receptor", Vector3(0, 0.8, 10), home_team_color)
+	_player("Primera base", Vector3(6.5, 0.8, 2.5), home_team_color)
+	_player("Segunda base", Vector3(1, 0.8, -3.8), home_team_color)
+	_player("Tercera base", Vector3(-6.5, 0.8, 2.5), home_team_color)
+	_player("Jardinero izquierdo", Vector3(-14, 0.8, -10), home_team_color)
+	_player("Jardinero central", Vector3(0, 0.8, -15), home_team_color)
+	_player("Jardinero derecho", Vector3(14, 0.8, -10), home_team_color)
+	_player("Campocorto", Vector3(-3, 0.8, -3), home_team_color)
 
 func _player(label: String, pos: Vector3, color: Color) -> void:
 	var body := MeshInstance3D.new()
