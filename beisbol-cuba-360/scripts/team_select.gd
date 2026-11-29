@@ -40,7 +40,7 @@ func _build_screen() -> void:
 	center.add_child(scroll)
 
 	var panel := PanelContainer.new()
-	panel.custom_minimum_size = Vector2(520, 0)
+	panel.custom_minimum_size = Vector2(320, 0)
 	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	panel.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	scroll.add_child(panel)
@@ -218,6 +218,8 @@ func _start_match() -> void:
 	var away_name := "Matanzas"
 	var stadium := "Latinoamericano"
 	var competition := "serie_nacional"
+	var home_id := "IND"
+	var away_id := "MTZ"
 	if mode_selector.selected == 1:
 		home_name = "Selección Cuba"
 		away_name = rival_input.text.strip_edges()
@@ -225,15 +227,21 @@ func _start_match() -> void:
 			away_name = "Rival internacional"
 		stadium = "Estadio por seleccionar"
 		competition = "seleccion_cuba"
+		home_id = "CUB"
+		away_id = "OPP"
 	else:
 		var home := _selected_team(home_selector)
 		var away := _selected_team(away_selector)
 		home_name = String(home.get("name", home_name))
 		away_name = String(away.get("name", away_name))
+		home_id = String(home.get("id", home_id))
+		away_id = String(away.get("id", away_id))
 		stadium = String(home.get("stadium", stadium))
 	root.set_meta("match_home_name", home_name)
 	root.set_meta("match_away_name", away_name)
 	root.set_meta("match_stadium_name", stadium)
+	root.set_meta("match_home_team_id", home_id)
+	root.set_meta("match_away_team_id", away_id)
 	root.set_meta("competition_mode", competition)
 	var error := get_tree().change_scene_to_file("res://scenes/main.tscn")
 	if error != OK:
