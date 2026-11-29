@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "collectedOn": "2026-11-28",
+  "purpose": "Visual research and source register for original 3D stadium, player, uniform, crowd and club asset creation.",
+  "usagePolicy": "Reference-only unless an individual file explicitly states an open license. Never download or ship protected news photographs, player portraits, brand marks, commercial sponsors or fan uploads without permission.",
+  "stadiums": [
+    {
+      "teamId": "PRI",
+      "stadium": "Capitán San Luis",
+      "team": "Pinar del Río",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/capitan-san-luis.html",
+      "referenceImage": null,
+      "imageTitle": "Capitán San Luis stadium gallery image",
+      "license": "Not stated on gallery page; reference only",
+      "creator": "Consultar pie de foto individual en Béisbol en Cuba",
+      "useStatus": "reference_only_permission_needed",
+      "notes": "User-submitted photo. Request permission from creator or use solely to study layout."
+    },
+    {
+      "teamId": "IJV",
+      "stadium": "Cristóbal Labra",
+      "team": "Isla de la Juventud",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/cristobal-labra.html",
+      "referenceImage": null,
+      "imageTitle": "Galería fotográfica de Cristóbal Labra",
+      "license": "No indicada en la página de galería; solo referencia visual hasta obtener autorización",
+      "creator": "Consultar pie de foto individual en Béisbol en Cuba",
+      "useStatus": "reference_only_permission_needed",
+      "notes": "La página del estadio incluye una fotografía o galería. Confirmar el archivo concreto, autor, fecha y licencia individual antes de incorporarlo al APK."
+    },
+    {
+      "teamId": "MAY",
+      "stadium": "Nelson Fernández",
+      "team": "Mayabeque",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/nelson-fernandez.html",
+      "referenceImage": null,
+      "imageTitle": "Galería fotográfica de Nelson Fernández",
+      "license": "No indicada en la página de galería; solo referencia visual hasta obtener autorización",
+      "creator": "Consultar pie de foto individual en Béisbol en Cuba",
+      "useStatus": "reference_only_permission_needed",
+      "notes": "La página del estadio incluye una fotografía o galería. Confirmar el archivo concreto, autor, fecha y licencia individual antes de incorporarlo al APK."
+    },
+    {
+      "teamId": "ART",
+      "stadium": "26 de Julio",
+      "team": "Artemisa",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/26-de-julio.html",
+      "referenceImage": null,
+      "imageTitle": "Estadio 26 de Julio",
+      "license": "Not stated on gallery page; reference only",
+      "creator": "Consultar pie de foto individual en Béisbol en Cuba",
+      "useStatus": "reference_only_permission_needed",
+      "notes": "Stadium history, home club and image reference."
+    },
+    {
+      "teamId": "IND",
+      "stadium": "Latinoamericano",
+      "team": "Industriales",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/latinoamericano.html",
+      "referenceImage": "https://commons.wikimedia.org/wiki/Category:Estadio_Latinoamericano",
+      "imageTitle": "La Habana - Estadio Latinoamericano",
+      "license": "CC BY-SA 2.0 Germany",
+      "creator": "Goodgirl",
+      "useStatus": "reusable_with_attribution_and_sharealike_review",
+      "notes": "Category holds multiple exterior, stands and crowd photos. Do not assume one category license covers all files.",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:La_Habana_-_Estadio_Latinoamericano.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/La_Habana_-_Estadio_Latinoamericano.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
+    },
+    {
+      "teamId": "MTZ",
+      "stadium": "Victoria de Girón",
+      "team": "Matanzas",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/victoria-de-giron.html",
+      "referenceImage": null,
+      "imageTitle": "Panoramic View of Victoria de Giron Stadium",
+      "license": "CC0 1.0",
+      "creator": "Ryan.kimber",
+      "useStatus": "reusable_under_cc0",
+      "notes": "User-submitted stadium image.",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Panoramic_View_of_Victoria_de_Giron_Stadium,_from_the_1st-base_line_seats,_Jan_2013.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Panoramic_View_of_Victoria_de_Giron_Stadium%2C_from_the_1st-base_line_seats%2C_Jan_2013.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "teamId": "CFG",
+      "stadium": "5 de Septiembre",
+      "team": "Cienfuegos",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/5-de-septiembre.html",
+      "referenceImage": "https://commons.wikimedia.org/wiki/File:CincodeSeptiembre.jpg",
+      "imageTitle": "CincodeSeptiembre.jpg",
+      "license": "Public domain (author dedication)",
+      "creator": "Lexus",
+      "useStatus": "reusable_public_domain",
+      "notes": "Public-domain dedication verified on individual file page.",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:CincodeSeptiembre.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/CincodeSeptiembre.jpg"
+    },
+    {
+      "teamId": "VCL",
+      "stadium": "Augusto César Sandino",
+      "team": "Villa Clara",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/augusto-cesar-sandino.html",
+      "referenceImage": null,
+      "imageTitle": "Galería fotográfica de Augusto César Sandino",
+      "license": "No indicada en la página de galería; solo referencia visual hasta obtener autorización",
+      "creator": "Consultar pie de foto individual en Béisbol en Cuba",
+      "useStatus": "reference_only_permission_needed",
+      "notes": "La página del estadio incluye una fotografía o galería. Confirmar el archivo concreto, autor, fecha y licencia individual antes de incorporarlo al APK."
+    },
+    {
+      "teamId": "SSP",
+      "stadium": "José Antonio Huelga",
+      "team": "Sancti Spíritus",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/jose-antonio-huelga.html",
+      "referenceImage": null,
+      "imageTitle": "Galería fotográfica de José Antonio Huelga",
+      "license": "No indicada en la página de galería; solo referencia visual hasta obtener autorización",
+      "creator": "Consultar pie de foto individual en Béisbol en Cuba",
+      "useStatus": "reference_only_permission_needed",
+      "notes": "La página del estadio incluye una fotografía o galería. Confirmar el archivo concreto, autor, fecha y licencia individual antes de incorporarlo al APK."
+    },
+    {
+      "teamId": "CAV",
+      "stadium": "José Ramón Cepero",
+      "team": "Ciego de Ávila",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/jose-ramon-cepero.html",
+      "referenceImage": null,
+      "imageTitle": "Galería fotográfica de José Ramón Cepero",
+      "license": "No indicada en la página de galería; solo referencia visual hasta obtener autorización",
+      "creator": "Consultar pie de foto individual en Béisbol en Cuba",
+      "useStatus": "reference_only_permission_needed",
+      "notes": "La página del estadio incluye una fotografía o galería. Confirmar el archivo concreto, autor, fecha y licencia individual antes de incorporarlo al APK."
+    },
+    {
+      "teamId": "CMG",
+      "stadium": "Cándido González",
+      "team": "Camagüey",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/candido-gonzalez.html",
+      "referenceImage": null,
+      "imageTitle": "Galería fotográfica de Cándido González",
+      "license": "No indicada en la página de galería; solo referencia visual hasta obtener autorización",
+      "creator": "Consultar pie de foto individual en Béisbol en Cuba",
+      "useStatus": "reference_only_permission_needed",
+      "notes": "La página del estadio incluye una fotografía o galería. Confirmar el archivo concreto, autor, fecha y licencia individual antes de incorporarlo al APK."
+    },
+    {
+      "teamId": "LTU",
+      "stadium": "Julio Antonio Mella",
+      "team": "Las Tunas",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/julio-antonio-mella.html",
+      "referenceImage": null,
+      "imageTitle": "JulioAntonioMella.jpg",
+      "license": "Public domain (author dedication)",
+      "creator": "Lexus",
+      "useStatus": "reusable_public_domain",
+      "notes": "Fan-submitted image showing stands before first pitch.",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:JulioAntonioMella.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/JulioAntonioMella.jpg"
+    },
+    {
+      "teamId": "HOL",
+      "stadium": "Calixto García",
+      "team": "Holguín",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/calixto-garcia.html",
+      "referenceImage": "https://commons.wikimedia.org/wiki/File:CalixtoGarcia.jpg",
+      "imageTitle": "CalixtoGarcia.jpg",
+      "license": "Public domain (author dedication)",
+      "creator": "Lexus",
+      "useStatus": "reusable_public_domain",
+      "notes": "Public-domain dedication verified on individual file page.",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:CalixtoGarcia.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/CalixtoGarcia.jpg"
+    },
+    {
+      "teamId": "GRA",
+      "stadium": "Mártires de Barbados",
+      "team": "Granma",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/martires-de-barbados.html",
+      "referenceImage": null,
+      "imageTitle": "Galería fotográfica de Mártires de Barbados",
+      "license": "No indicada en la página de galería; solo referencia visual hasta obtener autorización",
+      "creator": "Consultar pie de foto individual en Béisbol en Cuba",
+      "useStatus": "reference_only_permission_needed",
+      "notes": "La página del estadio incluye una fotografía o galería. Confirmar el archivo concreto, autor, fecha y licencia individual antes de incorporarlo al APK."
+    },
+    {
+      "teamId": "SCU",
+      "stadium": "Guillermón Moncada",
+      "team": "Santiago de Cuba",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/gillermon-moncada.html",
+      "referenceImage": "https://commons.wikimedia.org/wiki/File:Stadio_Guillermon_Moncada.JPG",
+      "imageTitle": "Stadio Guillermon Moncada",
+      "license": "Public domain (author dedication)",
+      "creator": "Ruigeroeland",
+      "useStatus": "reusable_public_domain",
+      "notes": "Public-domain dedication verified on individual file page.",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:Stadio_Guillermon_Moncada.JPG",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Stadio_Guillermon_Moncada.JPG"
+    },
+    {
+      "teamId": "GTM",
+      "stadium": "Nguyen Van Troi",
+      "team": "Guantánamo",
+      "galleryPage": "https://www.beisbolencuba.com/estadios/nguyen-van-troi.html",
+      "referenceImage": "https://commons.wikimedia.org/wiki/File:NguyenVanTroi.jpg",
+      "imageTitle": "NguyenVanTroi.jpg",
+      "license": "Public domain (author dedication)",
+      "creator": "Lexus",
+      "useStatus": "reusable_public_domain",
+      "notes": "Public-domain dedication verified on individual file page.",
+      "imagePage": "https://commons.wikimedia.org/wiki/File:NguyenVanTroi.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/NguyenVanTroi.jpg"
+    }
+  ],
+  "uniformsAndPlayers": [
+    {
+      "subject": "Industriales 2026-2027",
+      "sourcePage": "https://www.cibercuba.com/noticias/2026-10-09-u1-e197721-s27061-nid342358-industriales-estrena-camiseta-logo-empresa-privada",
+      "license": "Copyrighted editorial photography; reference only",
+      "notes": "Current white and blue kit with sponsor patch reported during the 65th season. Do not reproduce the private sponsor mark without authorization."
+    },
+    {
+      "subject": "Industriales players 2026",
+      "sourcePage": "https://swingcompleto.com/beisbol-cubano/industriales-domina-a-matanzas-con-jonrones-de-yasmany-tomas-y-yasser-julio-gonzalez-20260204-0016.html",
+      "license": "Copyrighted editorial photography; reference only",
+      "notes": "Player equipment, fabric, sleeve details and game poses."
+    },
+    {
+      "subject": "Matanzas Cocodrilos uniform",
+      "sourcePage": "https://swingcompleto.com/beisbol-cubano/matanzas-da-ko-a-industriales-y-barre-en-casa-yamichel-perez-inmenso-20260202-0019.html",
+      "license": "Copyrighted editorial photography; reference only",
+      "notes": "Red/white/gold jersey, cap and chest wordmark reference."
+    },
+    {
+      "subject": "Matanzas 64th Serie uniform",
+      "sourcePage": "https://sportsmedia.games/2025/10/25/64-serie-nacional-de-beisbol-cocodrilos-de-matanzas-vs-piratas-de-la-isla-donde-y-a-que-hora-es-el-juego-5/",
+      "license": "Copyrighted editorial photography; reference only",
+      "notes": "Red/yellow full uniform, piping and back number reference."
+    },
+    {
+      "subject": "Pinar del Río Vegueros",
+      "sourcePage": "https://swingcompleto.com/cubanos-grandes-ligas/pinar-gana-y-elimina-a-cienfuegos-villa-clara-sigue-con-vida-matanzas-a-liga-elite.-resumen-serie-nacional-20260104-0010.html",
+      "license": "Copyrighted editorial photography; reference only",
+      "notes": "Yellow/orange/black visual identity reference, not a guarantee of 65th-series kit."
+    },
+    {
+      "subject": "Selección Cuba 2026",
+      "sourcePage": "https://www.mlb.com/video/classic-archive-3-8-26-col-cub",
+      "license": "MLB editorial video/stills; licensed use required",
+      "notes": "White Cuba uniform with red/blue trim and game presentation reference."
+    },
+    {
+      "subject": "Selección Cuba international red kit",
+      "sourcePage": "https://apnews.com/article/708806a760a2bf6b23876f914141dada",
+      "license": "AP editorial photography/video; licensing required",
+      "notes": "International team presentation and red uniform reference."
+    },
+    {
+      "subject": "Logos and historical mascot visual study",
+      "sourcePage": "https://medium.com/revista-zunz%C3%BAn/logos-y-mascotas-del-b%C3%A9isbol-cubano-4a48a3949804",
+      "license": "Editorial reference only",
+      "notes": "Historical team identity, colors and mascot history; create original game logos unless explicit permission is obtained."
+    },
+    {
+      "subject": "Current 65th-series team and player photo galleries",
+      "sourcePage": "https://www.beisbolencuba.com/imagenes",
+      "license": "User-submitted gallery; permission must be established per photo",
+      "notes": "Useful for photographic reference, not a blanket license to download or package."
+    }
+  ],
+  "generalSources": [
+    "https://www.beisbolencuba.com/estadios",
+    "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027",
+    "https://www.beisbolencuba.com/sitemap.html",
+    "https://commons.wikimedia.org/wiki/Category:Baseball_venues_in_Cuba",
+    "https://commons.wikimedia.org/wiki/Category:Baseball_logos_of_Cuba",
+    "https://commons.wikimedia.org/wiki/Category:Baseball_teams_of_Cuba",
+    "https://www.beisbolencuba.com/estadios/"
+  ],
+  "missingResearch": "Complete current-season uniform photo coverage for every club and exact stadium photo coverage for all 16 home parks are not yet verified. Some fan gallery pages are historical and some photos have no reuse license.",
+  "sourceDirectory": "https://www.beisbolencuba.com/estadios/",
+  "stadiumGalleryCoverage": "All 16 Serie Nacional home stadium pages linked from the Beisbol en Cuba directory; the site says it is run by baseball fans and user image galleries are not a blanket reuse license.",
+  "openLicenseReferenceCount": 7,
+  "note": "Direct image file URLs are provided only for files with an explicitly reviewed open license. Editorial/fan gallery content is not packaged or treated as reusable.",
+  "teamProfiles": [
+    {
+      "teamId": "PRI",
+      "team": "Pinar del Río",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/pinar-del-rio.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "IJV",
+      "team": "Isla de la Juventud",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/isla-de-la-juventud.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "MAY",
+      "team": "Mayabeque",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/mayabeque.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "ART",
+      "team": "Artemisa",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/artemisa.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "IND",
+      "team": "Industriales",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/industriales.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "MTZ",
+      "team": "Matanzas",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/matanzas.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "CFG",
+      "team": "Cienfuegos",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/cienfuegos.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "VCL",
+      "team": "Villa Clara",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/villa-clara.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "SSP",
+      "team": "Sancti Spíritus",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/santi-spiritus.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "CAV",
+      "team": "Ciego de Ávila",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/ciego-de-avila.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "CMG",
+      "team": "Camagüey",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/camaguey.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "LTU",
+      "team": "Las Tunas",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/las-tunas.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "HOL",
+      "team": "Holguín",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/holguin.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "GRA",
+      "team": "Granma",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/granma.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "SCU",
+      "team": "Santiago de Cuba",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/santiago-de-cuba.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "GTM",
+      "team": "Guantánamo",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/guantanamo.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    }
+  ],
+  "playerAndUniformSourcePages": [
+    {
+      "title": "Photo gallery",
+      "url": "https://www.beisbolencuba.com/imagenes",
+      "content": "18 pages of match, player, team and stadium photography.",
+      "imageRights": "User submissions. Permission must be obtained per image."
+    },
+    {
+      "title": "Industriales team history and uniform imagery",
+      "url": "https://www.beisbolencuba.com/equipos/industriales.html",
+      "content": "Team history, historic uniform/logo imagery and current-season team section.",
+      "imageRights": "Reference only unless individual image license/permission is established."
+    },
+    {
+      "title": "Uniform and mascot history",
+      "url": "https://medium.com/revista-zunz%C3%BAn/logos-y-mascotas-del-b%C3%A9isbol-cubano-4a48a3949804",
+      "content": "Historical team colors, logos and mascots.",
+      "imageRights": "Historical editorial article; use as inspiration only."
+    },
+    {
+      "title": "Current 65th-series match photos",
+      "url": "https://swingcompleto.com/",
+      "content": "Recent match, player and uniform photography.",
+      "imageRights": "Copyrighted editorial photos; licensed use required."
+    }
+  ],
+  "profileDataNote": "The 65th-series team profile pages are dynamic participation/statistics pages, not the legal 32-player registration list and not a pre-game nine-player starting lineup."
+}

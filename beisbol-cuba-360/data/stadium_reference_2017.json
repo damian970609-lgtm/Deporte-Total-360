@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "description": "Historic public reference for capacity and outfield dimensions of the 16 Serie Nacional home parks. Not official current engineering data.",
+  "source": "https://www.todocuba.org/conozca-los-16-estadios-baseball-se-juega-la-serie-nacional-cuba/",
+  "crossCheckTeamStadiums": "https://cubadugout.com/cuban-baseball-teams/",
+  "units": {
+    "capacity": "spectators",
+    "fieldDimensionsFeet": "feet"
+  },
+  "stadiums": [
+    {
+      "teamId": "GTM",
+      "name": "Nguyen Van Troi",
+      "city": "Guantánamo",
+      "capacity": 14000,
+      "fieldDimensionsFeet": {
+        "right": 325,
+        "left": 325,
+        "center": 400
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "Legacy published values; verify with current stadium plans or on-site measurements before exact recreation."
+    },
+    {
+      "teamId": "SCU",
+      "name": "Guillermón Moncada",
+      "city": "Santiago de Cuba",
+      "capacity": 25000,
+      "fieldDimensionsFeet": {
+        "right": 330,
+        "left": 330,
+        "center": 400
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "Legacy published values; verify with current stadium plans or on-site measurements before exact recreation."
+    },
+    {
+      "teamId": "GRA",
+      "name": "Mártires de Barbados",
+      "city": "Bayamo",
+      "capacity": 15000,
+      "fieldDimensionsFeet": {
+        "right": 325,
+        "left": 325,
+        "center": 400
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "Legacy published values; verify with current stadium plans or on-site measurements before exact recreation."
+    },
+    {
+      "teamId": "HOL",
+      "name": "Calixto García",
+      "city": "Holguín",
+      "capacity": 30000,
+      "fieldDimensionsFeet": {
+        "right": 325,
+        "left": 325,
+        "center": 400
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "Legacy published values; verify with current stadium plans or on-site measurements before exact recreation."
+    },
+    {
+      "teamId": "LTU",
+      "name": "Julio Antonio Mella",
+      "city": "Las Tunas",
+      "capacity": 13000,
+      "fieldDimensionsFeet": {
+        "right": 325,
+        "left": 325,
+        "center": 400
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "Legacy published values; verify with current stadium plans or on-site measurements before exact recreation."
+    },
+    {
+      "teamId": "CMG",
+      "name": "Cándido González",
+      "city": "Camagüey",
+      "capacity": 15000,
+      "fieldDimensionsFeet": {
+        "right": 334,
+        "left": 334,
+        "center": 407
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "Legacy published values; verify with current stadium plans or on-site measurements before exact recreation."
+    },
+    {
+      "teamId": "CAV",
+      "name": "José Ramón Cepero",
+      "city": "Ciego de Ávila",
+      "capacity": 13000,
+      "fieldDimensionsFeet": {
+        "right": 325,
+        "left": 325,
+        "center": 400
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "Legacy published values; verify with current stadium plans or on-site measurements before exact recreation."
+    },
+    {
+      "teamId": "SSP",
+      "name": "José Antonio Huelga",
+      "city": "Sancti Spíritus",
+      "capacity": 15000,
+      "fieldDimensionsFeet": {
+        "right": 325,
+        "left": 325,
+        "center": 400
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "Legacy published values; verify with current stadium plans or on-site measurements before exact recreation."
+    },
+    {
+      "teamId": "VCL",
+      "name": "Augusto César Sandino",
+      "city": "Santa Clara",
+      "capacity": 20000,
+      "fieldDimensionsFeet": {
+        "right": 325,
+        "left": 325,
+        "center": 400
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "Legacy published values; verify with current stadium plans or on-site measurements before exact recreation."
+    },
+    {
+      "teamId": "CFG",
+      "name": "5 de Septiembre",
+      "city": "Cienfuegos",
+      "capacity": 30000,
+      "fieldDimensionsFeet": {
+        "right": 325,
+        "left": 325,
+        "center": 400
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "Legacy published values; verify with current stadium plans or on-site measurements before exact recreation."
+    },
+    {
+      "teamId": "MTZ",
+      "name": "Victoria de Girón",
+      "city": "Matanzas",
+      "capacity": 30000,
+      "fieldDimensionsFeet": {
+        "right": 325,
+        "left": 325,
+        "center": 400
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "Legacy published values; verify with current stadium plans or on-site measurements before exact recreation."
+    },
+    {
+      "teamId": "IND",
+      "name": "Latinoamericano",
+      "city": "La Habana",
+      "capacity": 55000,
+      "fieldDimensionsFeet": {
+        "right": 325,
+        "left": 325,
+        "center": 400
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "The 2017 article mislabels the home team in its text; the 2026 team/stadium directory identifies Latinoamericano as Industriales' home."
+    },
+    {
+      "teamId": "MAY",
+      "name": "Nelson Fernández",
+      "city": "San José de las Lajas",
+      "capacity": 3000,
+      "fieldDimensionsFeet": {
+        "right": 325,
+        "left": 325,
+        "center": 410
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "Legacy published values; verify with current stadium plans or on-site measurements before exact recreation."
+    },
+    {
+      "teamId": "PRI",
+      "name": "Capitán San Luis",
+      "city": "Pinar del Río",
+      "capacity": 15000,
+      "fieldDimensionsFeet": {
+        "right": 325,
+        "left": 325,
+        "center": 400
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "Legacy published values; verify with current stadium plans or on-site measurements before exact recreation."
+    },
+    {
+      "teamId": "IJV",
+      "name": "Cristóbal Labra",
+      "city": "Nueva Gerona",
+      "capacity": 5000,
+      "fieldDimensionsFeet": {
+        "right": 325,
+        "left": 325,
+        "center": 400
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "Legacy published values; verify with current stadium plans or on-site measurements before exact recreation."
+    },
+    {
+      "teamId": "ART",
+      "name": "26 de Julio",
+      "city": "Artemisa",
+      "capacity": 6000,
+      "fieldDimensionsFeet": {
+        "right": null,
+        "left": null,
+        "center": null
+      },
+      "surface": "Natural grass (reported by source)",
+      "sourceDate": "2017-07-13",
+      "verificationStatus": "historical_reference_not_currently_verified",
+      "note": "The cited source does not report outfield dimensions."
+    }
+  ]
+}
