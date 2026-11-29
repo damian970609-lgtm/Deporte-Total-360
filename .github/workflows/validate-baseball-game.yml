@@ -138,6 +138,9 @@ jobs:
       - name: Iniciar pantalla principal sin interfaz gráfica
         run: godot --headless --path beisbol-cuba-360 --quit-after 3
 
+      - name: Verificar que el menú inicial ocupa la pantalla
+        run: godot --headless --path beisbol-cuba-360 --script res://tests/test_team_select_layout.gd
+
       - name: Exportar APK Android de prueba
         run: |
           export GODOT_ANDROID_KEYSTORE_DEBUG_PATH="$HOME/.android/debug.keystore"
