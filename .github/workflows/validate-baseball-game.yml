@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-      - feature/beisbol-cuba-360-prototype
     paths:
       - "beisbol-cuba-360/**"
       - ".github/workflows/validate-baseball-game.yml"
@@ -13,6 +12,10 @@ on:
       - "beisbol-cuba-360/**"
       - ".github/workflows/validate-baseball-game.yml"
   workflow_dispatch:
+
+concurrency:
+  group: validate-baseball-\${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
