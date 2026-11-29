@@ -10,6 +10,10 @@ const PROFILES := {
 		"fps": 30,
 		"render_scale": 0.65,
 		"max_crowd": 40,
+		"texture_variant": "low",
+		"texture_max_edge": 512,
+		"lod_bias": 1.5,
+		"max_particles": 40,
 		"dynamic_shadows": false,
 		"target_frame_ms": 33.3
 	},
@@ -18,6 +22,10 @@ const PROFILES := {
 		"fps": 45,
 		"render_scale": 0.80,
 		"max_crowd": 140,
+		"texture_variant": "balanced",
+		"texture_max_edge": 1024,
+		"lod_bias": 1.0,
+		"max_particles": 100,
 		"dynamic_shadows": false,
 		"target_frame_ms": 22.2
 	},
@@ -26,6 +34,10 @@ const PROFILES := {
 		"fps": 60,
 		"render_scale": 0.90,
 		"max_crowd": 350,
+		"texture_variant": "high",
+		"texture_max_edge": 2048,
+		"lod_bias": 0.6,
+		"max_particles": 240,
 		"dynamic_shadows": true,
 		"target_frame_ms": 16.7
 	},
@@ -34,6 +46,10 @@ const PROFILES := {
 		"fps": 60,
 		"render_scale": 1.0,
 		"max_crowd": 700,
+		"texture_variant": "ultra",
+		"texture_max_edge": 4096,
+		"lod_bias": 0.3,
+		"max_particles": 500,
 		"dynamic_shadows": true,
 		"target_frame_ms": 16.7
 	}
