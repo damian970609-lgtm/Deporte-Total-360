@@ -19,12 +19,44 @@ permissions:
 
 jobs:
   validate-godot:
-    name: Importar y ejecutar proyecto Godot
+    name: Compilar complemento Android y validar Godot
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
+
+      - name: Configurar Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Configurar Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Instalar plataforma Android 35
+        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+
+      - name: Preparar Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+
+      - name: Compilar complemento de memoria Android
+        run: |
+          gradle -p beisbol-cuba-360/android_device_plugin \
+            :device-memory-plugin:assembleDebug \
+            :device-memory-plugin:assembleRelease
+
+      - name: Empaquetar AAR para Godot
+        run: |
+          mkdir -p beisbol-cuba-360/addons/DeviceMemoryPlugin/bin/debug
+          mkdir -p beisbol-cuba-360/addons/DeviceMemoryPlugin/bin/release
+          cp beisbol-cuba-360/android_device_plugin/device-memory-plugin/build/outputs/aar/device-memory-plugin-debug.aar \
+             beisbol-cuba-360/addons/DeviceMemoryPlugin/bin/debug/DeviceMemoryPlugin-debug.aar
+          cp beisbol-cuba-360/android_device_plugin/device-memory-plugin/build/outputs/aar/device-memory-plugin-release.aar \
+             beisbol-cuba-360/addons/DeviceMemoryPlugin/bin/release/DeviceMemoryPlugin-release.aar
 
       - name: Instalar Godot 4.4.1
         uses: chickensoft-games/setup-godot@v2
@@ -33,7 +65,7 @@ jobs:
           use-dotnet: false
           include-templates: false
 
-      - name: Verificar versión
+      - name: Verificar versión de Godot
         run: godot --version
 
       - name: Importar recursos y analizar proyecto
@@ -44,3 +76,13 @@ jobs:
 
       - name: Iniciar pantalla principal sin interfaz gráfica
         run: godot --headless --path beisbol-cuba-360 --quit-after 3
+
+      - name: Guardar AAR generado
+        uses: actions/upload-artifact@v4
+        with:
+          name: DeviceMemoryPlugin-Android-AAR
+          path: |
+            beisbol-cuba-360/addons/DeviceMemoryPlugin/bin/debug/DeviceMemoryPlugin-debug.aar
+            beisbol-cuba-360/addons/DeviceMemoryPlugin/bin/release/DeviceMemoryPlugin-release.aar
+          if-no-files-found: error
+          retention-days: 14
