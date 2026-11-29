@@ -102,6 +102,29 @@ jobs:
       - name: Instalar plantilla Android de Gradle en el proyecto
         run: godot --headless --editor --path beisbol-cuba-360 --install-android-build-template --quit
 
+      - name: Asegurar proyecto Gradle Android dentro de android/build
+        shell: bash
+        run: |
+          set -euo pipefail
+          SOURCE_ZIP="$(find "$HOME/.local/share/godot/export_templates" -type f -name android_source.zip -print -quit)"
+          test -n "$SOURCE_ZIP"
+          test -s "$SOURCE_ZIP"
+          TEMP_TEMPLATE="$(mktemp -d)"
+          unzip -q "$SOURCE_ZIP" -d "$TEMP_TEMPLATE"
+          SETTINGS_FILE="$(find "$TEMP_TEMPLATE" -maxdepth 5 -type f -name settings.gradle -print -quit)"
+          if [ -z "$SETTINGS_FILE" ]; then
+            echo "No se encontró settings.gradle en android_source.zip"
+            find "$TEMP_TEMPLATE" -maxdepth 3 -type f | head -n 80
+            exit 1
+          fi
+          TEMPLATE_ROOT="$(dirname "$SETTINGS_FILE")"
+          mkdir -p beisbol-cuba-360/android/build
+          cp -a "$TEMPLATE_ROOT/." beisbol-cuba-360/android/build/
+          test -s beisbol-cuba-360/android/build/settings.gradle
+          test -s beisbol-cuba-360/android/build/build.gradle
+          echo "Plantilla Gradle instalada desde: $SOURCE_ZIP"
+          find beisbol-cuba-360/android/build -maxdepth 2 -type f | sort | head -n 80
+
       - name: Probar reglas básicas del béisbol
         run: godot --headless --path beisbol-cuba-360 --script res://tests/test_baseball_rules.gd
 
