@@ -39,5 +39,8 @@ jobs:
       - name: Importar recursos y analizar proyecto
         run: godot --headless --editor --path beisbol-cuba-360 --quit
 
+      - name: Probar reglas básicas del béisbol
+        run: godot --headless --path beisbol-cuba-360 --script res://tests/test_baseball_rules.gd
+
       - name: Iniciar pantalla principal sin interfaz gráfica
         run: godot --headless --path beisbol-cuba-360 --quit-after 3
