@@ -122,6 +122,10 @@ jobs:
           cp -a "$TEMPLATE_ROOT/." beisbol-cuba-360/android/build/
           test -s beisbol-cuba-360/android/build/settings.gradle
           test -s beisbol-cuba-360/android/build/build.gradle
+          # Godot 4.4 checks this marker in res://android, the parent of android/build.
+          printf '%s\\n' '4.4.1.stable' > beisbol-cuba-360/android/.build_version
+          touch beisbol-cuba-360/android/build/.gdignore
+          test "$(cat beisbol-cuba-360/android/.build_version)" = "4.4.1.stable"
           echo "Plantilla Gradle instalada desde: $SOURCE_ZIP"
           find beisbol-cuba-360/android/build -maxdepth 2 -type f | sort | head -n 80
 
