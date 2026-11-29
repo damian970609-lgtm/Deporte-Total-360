@@ -1,49 +1,70 @@
 # BÉISBOL CUBA 360°
 
-Videojuego Android de béisbol con jugabilidad clásica, inspirado en la Serie Nacional cubana y la selección nacional.
+Videojuego Android de béisbol 3D con jugabilidad clásica, inspirado en la Serie Nacional cubana y la selección nacional.
 
-## Estado actual del repositorio
+## Estado actual
 
-El videojuego está aislado en esta carpeta; la app Flutter Deporte Total 360° de la raíz no se modifica.
+El videojuego está aislado en esta carpeta; la aplicación Flutter Deporte Total 360° de la raíz no se modifica.
 
-Incluye:
-- Proyecto Godot 4.4 con renderizador Compatibility.
+### Datos y referencias
 - Catálogo de 16 equipos de la 65.ª Serie Nacional 2026-2027.
-- Estadios principales y ficha histórica preliminar de capacidad/dimensiones.
-- Nóminas iniciales publicadas para los 16 equipos, con incidencias de verificación señaladas.
-- Convocatoria histórica de 24 jugadores de Cuba para Santo Domingo 2026.
-- Pantalla inicial para escoger Serie Nacional o selección Cuba y equipo local/visitante.
-- Motor de reglas aislado para bolas, strikes, fouls, walks, golpes, hits, outs, bases, entradas extras y walk-off; incluye pruebas automatizadas.
-- Prototipo 3D básico con campo provisional, jugadores temporales, pelota, marcador y botones de LANZAR/BATEAR.
-- Documentación del modelo de jugabilidad clásica y hoja de ruta.
+- Enlaces a las páginas de estadio y perfil de cada uno de los 16 equipos.
+- Nóminas iniciales publicadas, con fuentes, fecha y discrepancias registradas.
+- Convocatoria histórica de Cuba de 24 jugadores para Santo Domingo 2026.
+- Ficha histórica preliminar de capacidades y dimensiones de estadios.
+- Catálogo visual de 16 galerías de estadios, perfiles de club, fotos de jugadores y uniformes, y licencias individuales.
+- Siete referencias fotográficas de estadios con dominio público, CC0 o CC BY-SA identificadas individualmente. Las fotos editoriales y de aficionados son solo referencia hasta obtener permiso.
+
+### Juego
+- Proyecto Godot 4.4 con renderizador Compatibility para mayor alcance en dispositivos Android.
+- Selector para Serie Nacional o selección Cuba, equipo local/visitante y calidad gráfica.
+- Escena de partido 3D provisional con terreno, jugadores temporales, pelota, marcador y controles de lanzamiento/bateo.
+- Motor de reglas aislado para bolas, strikes, fouls, walks, hit by pitch, hits básicos, jonrón, outs, entradas y walk-off.
+- Pruebas automatizadas escritas para reglas y clasificación de perfiles gráficos.
+
+### Rendimiento Android
+- Complemento Android v2 que consulta RAM total, RAM disponible, clase de memoria de aplicación y señales de poca memoria de Android.
+- Perfiles Auto, Bajo, Equilibrado, Alto y Ultra.
+- Escala de renderizado 3D adaptable, límite de FPS, control de sombras y límite de público por perfil.
+- Regla de seguridad: bajar calidad ante presión crítica de memoria; no cargar los 16 estadios simultáneamente.
+- Perfil guardado localmente en la configuración del juego.
 
 ## Abrir el proyecto
 
-1. Instala Godot 4.x (la base se configuró para Godot 4.4).
-2. Abre el gestor de proyectos y selecciona la carpeta `beisbol-cuba-360`.
-3. Ejecuta el proyecto. La entrada actual es la pantalla de selección de competencia y equipos.
+1. Instala Godot 4.4.x.
+2. Abre la carpeta `beisbol-cuba-360` desde el gestor de proyectos.
+3. Ejecuta el proyecto. La escena inicial permite elegir competición, equipos y perfil de calidad.
 
-## Diseño de jugabilidad
+## Documentación
 
-La especificación de controles clásicos está en `docs/CLASSIC_GAMEPLAY.md`: bateo manual por tiempo y dirección, selección y apuntado de lanzamientos, fildeo manual, tiros a bases, corrido, alineaciones, bullpen, sustituciones y cámaras.
+- `docs/CLASSIC_GAMEPLAY.md`: diseño de controles clásicos.
+- `docs/RESEARCH_SOURCES.md`: investigación de Serie Nacional, equipos, estadios, nóminas y selección Cuba.
+- `docs/VISUAL_ASSET_PIPELINE.md`: referencias visuales y proceso de creación de activos 3D.
+- `docs/ASSET_LICENSES.md`: créditos y restricciones de uso de fotografías.
+- `docs/MOBILE_GRAPHICS_AND_MEMORY.md`: perfiles y adaptación de memoria.
+- `docs/ARCHITECTURE.md`: arquitectura y flujo de datos.
+- `docs/ROADMAP.md`: hitos de desarrollo.
 
-## Datos y fuentes
+Datos principales:
+- `data/serie_nacional_2026_27.json`
+- `data/stadium_reference_2017.json`
+- `data/visual_reference_catalog.json`
 
-- `data/serie_nacional_2026_27.json`: equipos, grupos, fuentes de nómina, jugadores y paletas de uniforme conceptuales.
-- `data/stadium_reference_2017.json`: medidas y capacidades históricas preliminares.
-- `docs/RESEARCH_SOURCES.md`: fuentes, fechas de corte, límites y notas de derechos.
+## Importante: estado de validación
 
-Los datos no son un feed oficial en tiempo real. Nóminas y uniformes deben actualizarse por temporada. Las camisetas y escudos se crearán de manera original o con autorización.
+Se añadió un workflow para compilar el complemento Android, importar y abrir el proyecto Godot en modo headless y ejecutar pruebas de reglas y RAM. La ejecución exitosa del workflow todavía no se ha confirmado. No existe todavía un APK de este videojuego.
 
-## Limitaciones actuales
+El campo y los jugadores aún utilizan geometría provisional. El motor de reglas no está conectado a todas las animaciones del partido. No hay todavía modelos humanos realistas, uniformes 3D, estadios detallados, animaciones completas, IA defensiva, audio, guardado de temporada ni exportación Android final.
 
-El flujo de GitHub Actions importa el proyecto, ejecuta pruebas de reglas y arranca la escena en modo headless cuando se activa. No se ha confirmado una ejecución de CI para esta revisión.\n\nNo es todavía un juego completo ni un APK instalable. El estadio y los jugadores usan geometría provisional; el motor actual no tiene reglas completas, IA defensiva, animaciones, estadística completa, modelos de uniformes, audio, guardado ni exportación Android configurada. La convocatoria de Cuba se conserva como roster histórico de Santo Domingo 2026; no se presenta como selección permanente.
+## Derechos de imagen
+
+Las fotografías del catálogo sirven como referencia. Solo las imágenes individuales con licencia explícita pueden reutilizarse conforme a sus condiciones. Fotos de jugadores, noticias, uniformes comerciales, escudos y patrocinadores requieren permiso o licencia. Para los activos 3D se priorizan modelos, emblemas y uniformes originales.
 
 ## Próximos hitos
 
-1. Importación y validación en Godot 4.4.
-2. Motor de reglas independiente y pruebas de béisbol.
-3. Lineup de nueve y alineaciones de pitcheo; conectar rosters.
-4. Bateo/pitcheo/fildeo clásicos con movimiento físico real.
-5. Modelos 3D, animaciones, estadios y uniformes.
-6. Exportación Android y pruebas de rendimiento en teléfonos reales.
+1. Pasar el análisis y las pruebas de GitHub Actions.
+2. Integrar el motor de reglas en el juego 3D.
+3. Desarrollar los controles completos de bateo, pitcheo, fildeo y corrido.
+4. Crear modelos humanos, animaciones, uniformes y 16 parques originales/auténticos.
+5. Conectar las alineaciones de nueve jugadores, rotación, bullpen y sustituciones.
+6. Exportar APK y medir rendimiento en móviles de 3/4 GB, 6 GB y 8 GB o más.
