@@ -74,6 +74,9 @@ jobs:
       - name: Probar reglas básicas del béisbol
         run: godot --headless --path beisbol-cuba-360 --script res://tests/test_baseball_rules.gd
 
+      - name: Probar detección de RAM y perfiles gráficos
+        run: godot --headless --path beisbol-cuba-360 --script res://tests/test_device_performance.gd
+
       - name: Iniciar pantalla principal sin interfaz gráfica
         run: godot --headless --path beisbol-cuba-360 --quit-after 3
 
