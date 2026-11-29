@@ -282,5 +282,146 @@
   "sourceDirectory": "https://www.beisbolencuba.com/estadios/",
   "stadiumGalleryCoverage": "All 16 Serie Nacional home stadium pages linked from the Beisbol en Cuba directory; the site says it is run by baseball fans and user image galleries are not a blanket reuse license.",
   "openLicenseReferenceCount": 7,
-  "note": "Direct image file URLs are provided only for files with an explicitly reviewed open license. Editorial/fan gallery content is not packaged or treated as reusable."
+  "note": "Direct image file URLs are provided only for files with an explicitly reviewed open license. Editorial/fan gallery content is not packaged or treated as reusable.",
+  "teamProfiles": [
+    {
+      "teamId": "PRI",
+      "team": "Pinar del Río",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/pinar-del-rio.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "IJV",
+      "team": "Isla de la Juventud",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/isla-de-la-juventud.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "MAY",
+      "team": "Mayabeque",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/mayabeque.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "ART",
+      "team": "Artemisa",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/artemisa.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "IND",
+      "team": "Industriales",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/industriales.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "MTZ",
+      "team": "Matanzas",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/matanzas.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "CFG",
+      "team": "Cienfuegos",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/cienfuegos.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "VCL",
+      "team": "Villa Clara",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/villa-clara.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "SSP",
+      "team": "Sancti Spíritus",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/santi-spiritus.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "CAV",
+      "team": "Ciego de Ávila",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/ciego-de-avila.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "CMG",
+      "team": "Camagüey",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/camaguey.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "LTU",
+      "team": "Las Tunas",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/las-tunas.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "HOL",
+      "team": "Holguín",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/holguin.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "GRA",
+      "team": "Granma",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/granma.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "SCU",
+      "team": "Santiago de Cuba",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/santiago-de-cuba.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    },
+    {
+      "teamId": "GTM",
+      "team": "Guantánamo",
+      "profileUrl": "https://www.beisbolencuba.com/series/serie-nacional-beisbol-2026-2027/guantanamo.html",
+      "content": "Current 65th-series team page with player participation/lineup list, season statistics and team branding image.",
+      "imageRights": "The team logo and player photos displayed on the page are not presumed reusable. Review each asset's author and license."
+    }
+  ],
+  "playerAndUniformSourcePages": [
+    {
+      "title": "Photo gallery",
+      "url": "https://www.beisbolencuba.com/imagenes",
+      "content": "18 pages of match, player, team and stadium photography.",
+      "imageRights": "User submissions. Permission must be obtained per image."
+    },
+    {
+      "title": "Industriales team history and uniform imagery",
+      "url": "https://www.beisbolencuba.com/equipos/industriales.html",
+      "content": "Team history, historic uniform/logo imagery and current-season team section.",
+      "imageRights": "Reference only unless individual image license/permission is established."
+    },
+    {
+      "title": "Uniform and mascot history",
+      "url": "https://medium.com/revista-zunz%C3%BAn/logos-y-mascotas-del-b%C3%A9isbol-cubano-4a48a3949804",
+      "content": "Historical team colors, logos and mascots.",
+      "imageRights": "Historical editorial article; use as inspiration only."
+    },
+    {
+      "title": "Current 65th-series match photos",
+      "url": "https://swingcompleto.com/",
+      "content": "Recent match, player and uniform photography.",
+      "imageRights": "Copyrighted editorial photos; licensed use required."
+    }
+  ],
+  "profileDataNote": "The 65th-series team profile pages are dynamic participation/statistics pages, not the legal 32-player registration list and not a pre-game nine-player starting lineup."
 }
