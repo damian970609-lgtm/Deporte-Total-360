@@ -34,9 +34,16 @@ func _build_screen() -> void:
 	center.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	add_child(center)
 
+	var scroll := ScrollContainer.new()
+	scroll.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	center.add_child(scroll)
+
 	var panel := PanelContainer.new()
-	panel.custom_minimum_size = Vector2(760, 570)
-	center.add_child(panel)
+	panel.custom_minimum_size = Vector2(520, 0)
+	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	panel.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	scroll.add_child(panel)
 
 	var margin := MarginContainer.new()
 	margin.add_theme_constant_override("margin_left", 28)
@@ -103,7 +110,13 @@ func _build_screen() -> void:
 	quality_selector.item_selected.connect(_on_quality_selected)
 	layout.add_child(quality_selector)
 	quality_detail = _detail_label()
-	quality_detail.text = "La calidad se ajustará a la memoria disponible y al rendimiento durante el partido."
+	var report := DevicePerformance.get_device_report()
+	var total_ram := int(report.get("total_ram_mb", 0))
+	var active_profile := String(DevicePerformance.current_profile.get("name", "Bajo"))
+	if total_ram > 0:
+		quality_detail.text = "RAM detectada: %.1f GB • Perfil: %s. Se ajustará durante el partido." % [float(total_ram) / 1024.0, active_profile]
+	else:
+		quality_detail.text = "Perfil automático conservador: %s. Se ajustará con los FPS porque esta plataforma no informa RAM exacta." % active_profile
 	layout.add_child(quality_detail)
 
 	rival_input = LineEdit.new()
