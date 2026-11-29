@@ -11,7 +11,7 @@ El complemento Android v2 `DeviceMemoryPlugin` consulta:
 - Indicador de dispositivo de poca RAM mediante `ActivityManager.isLowRamDevice()`.
 - Indicador de presión global de memoria mediante `ActivityManager.MemoryInfo.lowMemory`.
 
-Android documenta estos valores; `totalMem` y `availMem` no son equivalentes al tamaño del heap permitido a la aplicación. La clasificación utiliza todos los valores, no solo la RAM anunciada en la caja.
+Android documenta estos valores; `totalMem` y `availMem` no son equivalentes al tamaño del heap permitido a la aplicación. La clasificación utiliza todos los valores, no solo la RAM anunciada en la caja. Las primeras pruebas se orientarán también al teléfono Android de 4 GB que se usará como referencia, además de equipos de 3 GB, 6 GB y 8 GB o más.
 
 Si el complemento no está disponible, el juego cae a un perfil conservador estimado por núcleos de CPU y resolución de pantalla. Esa estimación nunca se muestra como una lectura real de RAM.
 
@@ -69,3 +69,14 @@ Probar como mínimo en dispositivos Android de 3/4 GB, 6 GB y 8 GB o más, compa
 - temperatura y estabilidad sostenida.
 
 La configuración final se decidirá con mediciones, no solo con la cantidad nominal de RAM.
+
+
+## Estado de implementación
+
+El prototipo incluye un script de perfiles adaptativos y un complemento Android v2 basado en `ActivityManager`. El complemento expone los cinco indicadores descritos y se compila como AAR mediante el workflow de GitHub Actions. El selector de calidad está presente en el menú inicial.
+
+La integración aún está pendiente de compilarse y probarse en un dispositivo Android. El público, las sombras y los LOD son políticas preparadas para los grupos del futuro contenido; el prototipo no contiene todavía multitudes o modelos de estadio de alta densidad. No se afirma que los FPS o límites de memoria ya hayan sido medidos.
+
+Se mantienen dos decisiones de arquitectura:
+- La versión Android principal usa el renderizador Compatibility para priorizar la cantidad de dispositivos compatibles.
+- Una futura variante de gama alta puede evaluarse con el renderizador Mobile de Godot; requerirá pruebas de GPU/Vulkan y no se activará automáticamente dentro de un mismo APK, porque el renderizador se selecciona al exportar el proyecto.
