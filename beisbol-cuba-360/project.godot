@@ -2,6 +2,7 @@
 config_version=5
 [application]
 config/name="Béisbol Cuba 360°"
+config/icon="res://assets/icon.svg"
 run/main_scene="res://scenes/team_select.tscn"
 config/features=PackedStringArray("4.4", "GL Compatibility")
 [display]
