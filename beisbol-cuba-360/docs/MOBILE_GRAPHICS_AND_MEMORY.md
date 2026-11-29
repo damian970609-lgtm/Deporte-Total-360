@@ -19,10 +19,10 @@ Si el complemento no está disponible, el juego cae a un perfil conservador esti
 
 | Perfil | RAM total orientativa | FPS objetivo | Escala 3D | Público visible | Sombras dinámicas |
 |---|---:|---:|---:|---:|---|
-| Bajo | 3 GB o menos | 30 | 65 % | 40 | No |
-| Equilibrado | 4 GB | 45 | 80 % | 140 | No |
-| Alto | 6 GB | 60 | 90 % | 350 | Sí |
-| Ultra | 8 GB o más | 60 | 100 % | 700 | Sí |
+| Bajo | 3 GB o menos | 30 | 65 % | 40 | 512 px | No |
+| Equilibrado | 4 GB | 45 | 80 % | 140 | 1K | No |
+| Alto | 6 GB | 60 | 90 % | 350 | 2K | Sí |
+| Ultra | 8 GB o más | 60 | 100 % | 700 | 4K selectivo | Sí |
 
 Estos cortes son parámetros iniciales de ingeniería, no una certificación de que todos los teléfonos con esa RAM soportarán el mismo rendimiento. La GPU, el procesador, la resolución, la temperatura, la memoria disponible y el fabricante afectan el resultado.
 
@@ -78,5 +78,5 @@ El prototipo incluye un script de perfiles adaptativos y un complemento Android 
 La integración aún está pendiente de compilarse y probarse en un dispositivo Android. El público, las sombras y los LOD son políticas preparadas para los grupos del futuro contenido; el prototipo no contiene todavía multitudes o modelos de estadio de alta densidad. No se afirma que los FPS o límites de memoria ya hayan sido medidos.
 
 Se mantienen dos decisiones de arquitectura:
-- La versión Android principal usa el renderizador Compatibility para priorizar la cantidad de dispositivos compatibles.
+- La versión Android principal usa el renderizador Compatibility para priorizar la cantidad de dispositivos compatibles. Cada perfil expone también `texture_variant`, `texture_max_edge`, `lod_bias` y `max_particles`; el futuro gestor de activos debe elegir la variante de textura antes de cargar cada estadio/uniforme y no conservar variantes de más resolución en RAM.
 - Una futura variante de gama alta puede evaluarse con el renderizador Mobile de Godot; requerirá pruebas de GPU/Vulkan y no se activará automáticamente dentro de un mismo APK, porque el renderizador se selecciona al exportar el proyecto.
