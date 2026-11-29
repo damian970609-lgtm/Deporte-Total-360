@@ -18,6 +18,7 @@ func _run_layout_test() -> void:
 		quit(1)
 		return
 
+	root.size = Vector2i(1280, 720)
 	root.add_child(screen)
 	await process_frame
 	await process_frame
@@ -26,12 +27,11 @@ func _run_layout_test() -> void:
 	if scroll == null:
 		_print_tree(screen, 0)
 	_expect(scroll != null, "el menú debe contener su área desplazable")
+	_expect(screen.size.x > 0.0 and screen.size.y > 0.0, "la pantalla inicial debe tener dimensiones")
 	if scroll != null:
-		_expect((scroll.size_flags_horizontal & Control.SIZE_EXPAND) != 0, "el área debe expandirse horizontalmente")
-		_expect((scroll.size_flags_vertical & Control.SIZE_EXPAND) != 0, "el área debe expandirse verticalmente")
-		_expect(scroll.size.x > 0.0, "el área del menú no debe tener ancho cero")
-		_expect(scroll.size.y > 0.0, "el área del menú no debe tener alto cero")
-		print("Tamaño del menú: ", scroll.size)
+		_expect(scroll.size.x >= screen.size.x * 0.95, "el área del menú debe ocupar el ancho de la pantalla")
+		_expect(scroll.size.y >= screen.size.y * 0.95, "el área del menú debe ocupar el alto de la pantalla")
+		print("Pantalla: ", screen.size, " • Área del menú: ", scroll.size)
 
 	if failures == 0:
 		print("TEAM SELECT LAYOUT TESTS: PASS")
