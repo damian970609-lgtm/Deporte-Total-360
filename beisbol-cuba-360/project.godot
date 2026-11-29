@@ -2,7 +2,7 @@
 config_version=5
 [application]
 config/name="Béisbol Cuba 360°"
-run/main_scene="res://scenes/main.tscn"
+run/main_scene="res://scenes/team_select.tscn"
 config/features=PackedStringArray("4.4", "GL Compatibility")
 [display]
 window/size/viewport_width=1280
