@@ -17,7 +17,8 @@ class DeviceMemoryPlugin(godot: Godot) : GodotPlugin(godot) {
     override fun getPluginName(): String = "DeviceMemoryPlugin"
 
     private fun activityManager(): ActivityManager? {
-        return activity.getSystemService(Context.ACTIVITY_SERVICE) as? ActivityManager
+        val currentActivity = getActivity() ?: return null
+        return currentActivity.getSystemService(Context.ACTIVITY_SERVICE) as? ActivityManager
     }
 
     @UsedByGodot
