@@ -1,7 +1,7 @@
 @tool
 extends EditorPlugin
 
-var export_plugin: AndroidMemoryExportPlugin
+var export_plugin: EditorExportPlugin
 
 func _enter_tree() -> void:
 	export_plugin = AndroidMemoryExportPlugin.new()
