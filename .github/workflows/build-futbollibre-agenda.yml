@@ -61,8 +61,8 @@ jobs:
 
           if 'android.permission.INTERNET' not in content:
               content = re.sub(
-                  r'(<manifest\\b[^>]*>)',
-                  r'\\1\\n    <uses-permission android:name="android.permission.INTERNET" />',
+                  r'(<manifest\b[^>]*>)',
+                  r'\1\n    <uses-permission android:name="android.permission.INTERNET" />',
                   content,
                   count=1,
               )
@@ -74,7 +74,7 @@ jobs:
               count=1,
           )
           content = re.sub(
-              r'<application\\b',
+              r'<application\b',
               '<application android:hardwareAccelerated="true"',
               content,
               count=1,
