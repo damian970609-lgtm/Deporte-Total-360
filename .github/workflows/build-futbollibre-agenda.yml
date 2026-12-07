@@ -1,0 +1,95 @@
+name: Crear APK de Fútbol Libre Agenda
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'futbollibre-agenda-app/**'
+      - '.github/workflows/build-futbollibre-agenda.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Compilar APK de la Agenda Web
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Configurar Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Instalar Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.47.8'
+          cache: true
+
+      - name: Generar estructura Android
+        working-directory: futbollibre-agenda-app
+        run: flutter create --platforms=android --project-name futbollibre_agenda --org com.deportetotal360 .
+
+      - name: Instalar dependencias
+        working-directory: futbollibre-agenda-app
+        run: flutter pub get
+
+      - name: Analizar Dart
+        working-directory: futbollibre-agenda-app
+        run: flutter analyze --no-pub --no-fatal-infos
+
+      - name: Ejecutar pruebas
+        working-directory: futbollibre-agenda-app
+        run: flutter test --no-pub
+
+      - name: Preparar permisos y nombre de la aplicación
+        working-directory: futbollibre-agenda-app
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          manifest = Path('android/app/src/main/AndroidManifest.xml')
+          content = manifest.read_text(encoding='utf-8')
+
+          if 'android.permission.INTERNET' not in content:
+              content = re.sub(
+                  r'(<manifest\\b[^>]*>)',
+                  r'\\1\\n    <uses-permission android:name="android.permission.INTERNET" />',
+                  content,
+                  count=1,
+              )
+
+          content = re.sub(
+              r'android:label="[^"]*"',
+              'android:label="Fútbol Libre Agenda"',
+              content,
+              count=1,
+          )
+          content = re.sub(
+              r'<application\\b',
+              '<application android:hardwareAccelerated="true"',
+              content,
+              count=1,
+          )
+          manifest.write_text(content, encoding='utf-8')
+          PY
+
+      - name: Compilar APK release
+        working-directory: futbollibre-agenda-app
+        run: flutter build apk --release --no-pub
+
+      - name: Publicar APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: FutbolLibre-Agenda-APK
+          path: futbollibre-agenda-app/build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error
+          retention-days: 14
