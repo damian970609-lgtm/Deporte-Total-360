@@ -37,6 +37,10 @@ jobs:
         working-directory: futbollibre-agenda-app
         run: flutter create --platforms=android --project-name futbollibre_agenda --org com.deportetotal360 .
 
+      - name: Retirar la prueba de ejemplo generada por Flutter
+        working-directory: futbollibre-agenda-app
+        run: rm -f test/widget_test.dart
+
       - name: Instalar dependencias
         working-directory: futbollibre-agenda-app
         run: flutter pub get
