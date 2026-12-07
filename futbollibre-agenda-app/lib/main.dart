@@ -23,7 +23,7 @@ class FutbolLibreAgendaApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Fútbol Libre Agenda',
+      title: 'Deportes en vivo',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         brightness: Brightness.dark,
