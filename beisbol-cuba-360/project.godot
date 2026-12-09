@@ -1,0 +1,26 @@
+; BÉISBOL CUBA 360° - Godot 4 project
+config_version=5
+[application]
+config/name="Béisbol Cuba 360°"
+config/icon="res://assets/icon.svg"
+run/main_scene="res://scenes/team_select.tscn"
+config/features=PackedStringArray("4.4", "GL Compatibility")
+[display]
+window/handheld/orientation=0
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=960
+window/size/window_height_override=540
+window/stretch/mode="canvas_items"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.025, 0.045, 0.07, 1)
+
+[autoload]
+DevicePerformance="*res://scripts/device_performance.gd"
+
+[editor_plugins]
+enabled=PackedStringArray("res://addons/DeviceMemoryPlugin/plugin.cfg")
+
